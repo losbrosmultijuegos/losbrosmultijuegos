@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Los Bros Multijuegos: videojuegos, vídeos, novedades y diversión.">
+<title>Los Bros Multijuegos | Zona Gamer</title>
+<style>
+:root{--navy:#06132e;--deep:#081d45;--blue:#08baff;--cyan:#00e5ff;--purple:#8b35ff;--pink:#ed36ff;--white:#f7fbff;--muted:#c0d3f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#174b9a 0,#091b3d 42%,#050d20 100%);overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,93%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#04102aee;border-bottom:2px solid #087dff;box-shadow:0 6px 25px #008cff33;backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:1000;font-size:1.15rem;line-height:1.05;text-shadow:0 3px #001}.brand b{display:block;color:#00d9ff;font-size:1.2rem;font-style:italic;letter-spacing:1px}
+nav{display:flex;gap:clamp(10px,2.4vw,30px);align-items:center;font-weight:850}nav a{padding:10px 0;color:#e5f1ff;text-shadow:0 2px #001}nav a:hover{color:#00e5ff}
+.yt{background:#f01824;padding:11px 17px;border-radius:12px;box-shadow:0 5px 0 #970b18,0 0 22px #ff273b66;font-weight:950}
+.hero{position:relative;padding:70px 0 55px;overflow:hidden;background:linear-gradient(180deg,#0877df44,#071a3a00),radial-gradient(ellipse at 50% 25%,#12bfff55,transparent 58%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(120deg,transparent 45%,#ffffff08 46%,transparent 47%),linear-gradient(25deg,transparent 45%,#ffffff08 46%,transparent 47%);background-size:80px 80px;pointer-events:none}
+.hero-inner{position:relative;text-align:center;max-width:900px;margin:auto}.pill{display:inline-block;padding:8px 15px;border:1px solid #47dfff88;border-radius:30px;background:#062957cc;color:#9cf4ff;font-size:.82rem;font-weight:950;letter-spacing:1.3px;box-shadow:0 0 18px #00bfff33}
+h1{font-size:clamp(2.8rem,8vw,6.2rem);line-height:.95;letter-spacing:-3px;margin:22px 0 12px;font-weight:1000;text-transform:uppercase;text-shadow:0 5px 0 #092d66,0 9px 0 #03152e,0 0 30px #04c9ff88}
+h1 span{display:block;color:#10dfff;font-style:italic;-webkit-text-stroke:1px #e8ffff;text-shadow:0 5px 0 #0750a9,0 10px 0 #03152e,0 0 28px #00c8ff}
+.hero p{font-size:1.15rem;color:#d4e8ff;font-weight:650}.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;padding:13px 22px;border-radius:13px;background:linear-gradient(180deg,#21d9ff,#0877ed);border:2px solid #aaf7ff;color:white;font-weight:1000;text-transform:uppercase;box-shadow:0 5px 0 #06458c,0 0 24px #00c8ff66;transition:.18s}.btn:hover{transform:translateY(-3px);filter:brightness(1.13)}.btn.purple{background:linear-gradient(180deg,#bd4cff,#7025e9);border-color:#edb5ff;box-shadow:0 5px 0 #42128f,0 0 24px #9b35ff66}.btn.pink{background:linear-gradient(180deg,#ff79d2,#e6008f);border-color:#ffc4e9;box-shadow:0 5px 0 #97005d,0 0 24px #ff39b866}
+.hero-icons{display:flex;justify-content:center;gap:18px;margin-top:36px;flex-wrap:wrap}.game-icon{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-size:2.2rem;background:linear-gradient(145deg,#174d9d,#071c45);border:2px solid #38dfff;box-shadow:0 8px 0 #03132e,0 0 20px #00c8ff44;transform:rotate(-4deg)}.game-icon:nth-child(even){transform:rotate(5deg);border-color:#bd72ff}
+section{padding:35px 0}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-size:1.8rem;text-transform:uppercase;font-weight:1000;text-shadow:0 3px #03132e}.section-title .symbol{font-size:1.6rem}
+.layout{display:grid;grid-template-columns:1.5fr .85fr;gap:22px}.panel{background:linear-gradient(145deg,#0d2b60ee,#071735f5);border:2px solid #167de8;border-radius:20px;box-shadow:0 8px 0 #03132e,0 0 25px #087cff25;overflow:hidden}.panel-head{padding:15px 19px;background:linear-gradient(90deg,#6221c8,#192e82);border-bottom:2px solid #8e58ff;font-size:1.2rem;font-weight:1000;text-transform:uppercase}
+.feature{padding:18px}.feature-art{min-height:190px;border-radius:14px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 70% 20%,#42dfff,#1557c6 40%,#32106f 100%);border:2px solid #5ce7ff;font-size:clamp(2rem,5vw,4rem);font-weight:1000;font-style:italic;text-shadow:0 5px #082a68,0 0 18px #fff}.feature h3{margin:14px 0 5px;font-size:1.35rem}.feature p,.side p,.about p{color:var(--muted);margin:0 0 14px}
+.side{padding:18px}.side+.side{border-top:1px solid #2d66a9}.side h3{margin:0 0 9px;text-transform:uppercase}.side .btn{font-size:.85rem;padding:10px 14px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.game{padding:9px;background:linear-gradient(145deg,#123b7c,#081a3d);border:2px solid #246fc5;border-radius:17px;text-align:center;box-shadow:0 6px 0 #03132e;transition:.18s}.game:hover{transform:translateY(-5px);border-color:#00e5ff;box-shadow:0 8px 0 #03132e,0 0 20px #00bfff55}.game{font:inherit;color:inherit;cursor:pointer;width:100%}.game-art{height:105px;border-radius:10px;display:grid;place-items:center;font-size:2.8rem;background:linear-gradient(145deg,#218de9,#4820a3)}.game:nth-child(2) .game-art{background:linear-gradient(145deg,#9b5525,#45200f)}.game:nth-child(3) .game-art{background:linear-gradient(145deg,#39b85a,#126d91)}.game:nth-child(4) .game-art{background:linear-gradient(145deg,#ff78d0,#5639c6)}.game strong{display:block;padding:9px 0 3px;text-transform:uppercase}
+.about{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:center;padding:25px}.avatar{height:100px;border-radius:22px;display:grid;place-items:center;font-size:3.5rem;background:linear-gradient(145deg,#7a37ed,#04bde7);border:2px solid #c8a4ff;box-shadow:0 5px 0 #03132e}.about h2{margin:0 0 8px;text-transform:uppercase}
+.join{padding:30px;text-align:center;border-radius:20px;background:linear-gradient(110deg,#5b1bc4,#0866b9,#05a8c0);border:2px solid #b7f7ff;box-shadow:0 8px 0 #03132e,0 0 30px #00bfff33}.join h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:0 0 7px;text-transform:uppercase}.join p{color:#e2f5ff}
+.join-actions{display:flex;justify-content:center;align-items:center;gap:32px;flex-wrap:wrap;margin-top:18px}
+.btn.youtube-sub{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(180deg,#ff4545,#d90000);border-color:#ffb0b0;box-shadow:0 5px 0 #850000,0 0 24px #ff202066}
+.btn.youtube-sub:hover{filter:brightness(1.12)}
+.btn.youtube-sub svg{width:22px;height:22px;flex:0 0 22px;display:block}
+footer{padding:25px 0;margin-top:35px;border-top:1px solid #1b5794;color:#aac6e9;background:#030b1b}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#010817dd;backdrop-filter:blur(7px);align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-card{position:relative;width:min(460px,100%);padding:30px;background:linear-gradient(145deg,#10366f,#071631);border:3px solid #00cfff;border-radius:22px;text-align:center;box-shadow:0 0 0 5px #6723c9,0 0 40px #00cfff77}.modal-card h2{margin:0 0 14px;font-size:2rem;text-transform:uppercase}.modal-card p{color:#d8eaff}.modal-card a{color:#00e5ff;font-weight:900;overflow-wrap:anywhere}.modal-close{position:absolute;right:13px;top:8px;border:0;background:none;color:white;font-size:2rem;cursor:pointer}
+@media(max-width:850px){.nav{padding:13px 0;flex-wrap:wrap}.layout{grid-template-columns:1fr}.games{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nav{justify-content:center}nav{width:100%;justify-content:center;flex-wrap:wrap;font-size:.85rem;gap:13px}.yt{padding:8px 12px}.hero{padding:48px 0}.about{grid-template-columns:1fr;text-align:center}.avatar{width:90px;margin:auto}.section-title{font-size:1.45rem}}
+
+.roblox-list{display:grid;gap:11px;margin-top:18px}
+.roblox-user{display:block;padding:12px 15px;border-radius:12px;background:linear-gradient(90deg,#173e83,#31206c);border:1px solid #6d9cff;color:#fff;font-weight:900;text-align:left;transition:.15s}
+.roblox-user:hover{background:linear-gradient(90deg,#087ec4,#6426b5);border-color:#9df4ff;transform:translateX(3px)}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio">👑 LOS BROS <b>MULTIJUEGOS</b></a>
+<nav><a href="#inicio">🏠 Inicio</a><a href="#juegos">🎮 Videojuegos</a><a href="#blog">📰 Blog</a><a href="#nosotros">⭐ Sobre nosotros</a><a href="#contacto" id="contactLink">✉️ Contacto</a></nav>
+<a class="yt" href="https://www.youtube.com/@LosBrosMultijuegos?sub_confirmation=1" target="_blank" rel="noopener">SUSCRÍBETE</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-inner">
+<span class="pill">⚡ TU ZONA GAMER OFICIAL ⚡</span>
+<h1>LOS BROS <span>MULTIJUEGOS</span></h1>
+<p>🎮 ¡Juegos, diversión y mucho más! Bienvenido a nuestra aventura gamer.</p>
+<div class="actions"><a class="btn" href="#blog">🔥 Ver novedades</a><a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">▶ Ver el canal</a></div>
+<div class="hero-icons"><div class="game-icon">🎮</div><div class="game-icon">👾</div><div class="game-icon">🏆</div><div class="game-icon">🚀</div><div class="game-icon">⚡</div></div>
+</div></section>
+<div class="wrap">
+<div class="layout" id="blog">
+<section><h2 class="section-title"><span class="symbol">📢</span> Últimas noticias</h2>
+<article class="panel"><div class="panel-head">⭐ Novedades de Los Bros</div><div class="feature">
+<div class="feature-art">¡MODO GAMER<br>ACTIVADO! 🎮</div>
+<h3>¡Bienvenidos a nuestra web!</h3><p>Este es el punto de encuentro de Los Bros Multijuegos. Aquí compartiremos vídeos, novedades, juegos y noticias de nuestra comunidad.</p>
+<a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Ver vídeos →</a>
+</div></article></section>
+<aside><h2 class="section-title"><span class="symbol">🚀</span> Comunidad</h2>
+<div class="panel"><div class="panel-head">▶ Síguenos</div><div class="side"><h3>¡No te pierdas nada!</h3><p>Entra en nuestro canal y descubre los nuevos vídeos.</p><a class="btn" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Visitar YouTube ↗</a></div>
+<div class="side" id="nosotros"><h3>👑 Sobre nosotros</h3><p>Somos Los Bros Multijuegos, una comunidad que disfruta de los videojuegos y de compartir grandes momentos.</p></div></div></aside>
+</div>
+<section id="juegos"><h2 class="section-title"><span class="symbol">🎮</span> Nuestros videojuegos</h2>
+<div class="games">
+<button class="game fortnite-trigger" id="fortniteTrigger" type="button" aria-haspopup="dialog" aria-controls="fortniteModal"><div class="game-art">🪂</div><strong>Fortnite</strong></button>
+<button class="game roblox-trigger" id="robloxTrigger" type="button" aria-haspopup="dialog" aria-controls="robloxModal"><div class="game-art">🧱</div><strong>Roblox</strong></button>
+</div></section>
+<section><div class="panel about"><div class="avatar">👑</div><div><h2>¡Somos Los Bros Multijuegos!</h2><p>Un espacio para compartir nuestra pasión por los videojuegos, descubrir nuevos retos y divertirnos juntos. ¡Gracias por formar parte de esta aventura!</p></div></div></section>
+<section id="contacto"><div class="join"><h2>🏆 ¡Únete a la aventura!</h2><p>Visita nuestro canal y acompáñanos en cada partida.</p><div class="join-actions"><a class="btn pink" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">¡Vamos al canal! ▶</a><a class="btn youtube-sub" href="https://www.youtube.com/@LosBrosMultijuegos?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>SUSCRÍBETE</a></div></div></section>
+</div></main>
+<footer><div class="wrap foot"><span>© 2026 Los Bros Multijuegos</span><span>🎮 Hecho para la comunidad gamer</span></div></footer>
+
+<div id="robloxModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="robloxTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeRoblox" aria-label="Cerrar">×</button>
+    <h2 id="robloxTitle">Nuestros Usuarios De Roblox</h2>
+    <div class="roblox-list">
+      <a class="roblox-user" href="https://www.roblox.com/es/users/8127700946/profile" target="_blank" rel="noopener">Markelmejejor ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/7276911969/profile" target="_blank" rel="noopener">Messi10inter74 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/9369591567/profile" target="_blank" rel="noopener">Rodrigoes273 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/11597760944/profile?friendshipSourceType=PlayerSearch" target="_blank" rel="noopener">oierelmejejor ↗</a>
+    </div>
+  </div>
+</div>
+
+
+<div id="fortniteModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="fortniteTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeFortnite" aria-label="Cerrar">×</button>
+    <h2 id="fortniteTitle">NUESTROS USUARIOS DE FORTNITE</h2>
+    <div class="roblox-list">
+      <div class="roblox-user">Markelmejejor O KAZZI TE MATØツ</div>
+      <div class="roblox-user">ItchyReptile7363 (Messi10inter74)</div>
+      <div class="roblox-user">RunningClown2735 (Rodrigoes273)</div>
+    </div>
+  </div>
+</div>
+
+<div id="contactModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle"><div class="modal-card">
+<button class="modal-close" id="closeContact" aria-label="Cerrar">×</button><h2 id="contactTitle">✉️ Contacto</h2><p>Email:</p><a href="mailto:losbrosmultijuegos@gmail.com">losbrosmultijuegos@gmail.com</a>
+</div></div>
+<script>
+
+const fortniteModal=document.getElementById('fortniteModal');
+const fortniteTrigger=document.getElementById('fortniteTrigger');
+const closeFortnite=document.getElementById('closeFortnite');
+function openFortnite(){fortniteModal.classList.add('open');fortniteModal.setAttribute('aria-hidden','false');closeFortnite.focus()}
+function hideFortnite(){fortniteModal.classList.remove('open');fortniteModal.setAttribute('aria-hidden','true');fortniteTrigger.focus()}
+fortniteTrigger.addEventListener('click',openFortnite);
+closeFortnite.addEventListener('click',hideFortnite);
+fortniteModal.addEventListener('click',e=>{if(e.target===fortniteModal)hideFortnite()});
+
+const robloxModal=document.getElementById('robloxModal');
+const robloxTrigger=document.getElementById('robloxTrigger');
+const closeRoblox=document.getElementById('closeRoblox');
+function openRoblox(){robloxModal.classList.add('open');robloxModal.setAttribute('aria-hidden','false');closeRoblox.focus()}
+function hideRoblox(){robloxModal.classList.remove('open');robloxModal.setAttribute('aria-hidden','true');robloxTrigger.focus()}
+robloxTrigger.addEventListener('click',openRoblox);
+closeRoblox.addEventListener('click',hideRoblox);
+robloxModal.addEventListener('click',e=>{if(e.target===robloxModal)hideRoblox()});
+
+const modal=document.getElementById('contactModal'),link=document.getElementById('contactLink'),close=document.getElementById('closeContact');
+function openModal(e){e.preventDefault();modal.classList.add('open');modal.setAttribute('aria-hidden','false');close.focus()}
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');link.focus()}
+link.addEventListener('click',openModal);close.addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();if(e.key==='Escape'&&robloxModal.classList.contains('open'))hideRoblox();if(e.key==='Escape'&&fortniteModal.classList.contains('open'))hideFortnite()});
+</script>
+</body></html>
