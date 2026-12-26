@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Los Bros Multijuegos: videojuegos, vídeos, novedades y diversión.">
+<title>Los Bros Multijuegos | Zona Gamer</title>
+<style>
+:root{--navy:#06132e;--deep:#081d45;--blue:#08baff;--cyan:#00e5ff;--purple:#8b35ff;--pink:#ed36ff;--white:#f7fbff;--muted:#c0d3f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#174b9a 0,#091b3d 42%,#050d20 100%);overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,93%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#04102aee;border-bottom:2px solid #087dff;box-shadow:0 6px 25px #008cff33;backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:1000;font-size:1.15rem;line-height:1.05;text-shadow:0 3px #001}.brand b{display:block;color:#00d9ff;font-size:1.2rem;font-style:italic;letter-spacing:1px}
+nav{display:flex;gap:clamp(10px,2.4vw,30px);align-items:center;font-weight:850}nav a{padding:10px 0;color:#e5f1ff;text-shadow:0 2px #001}nav a:hover{color:#00e5ff}
+.yt{background:#f01824;padding:11px 17px;border-radius:12px;box-shadow:0 5px 0 #970b18,0 0 22px #ff273b66;font-weight:950}
+.hero{position:relative;padding:70px 0 55px;overflow:hidden;background:linear-gradient(180deg,#0877df44,#071a3a00),radial-gradient(ellipse at 50% 25%,#12bfff55,transparent 58%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(120deg,transparent 45%,#ffffff08 46%,transparent 47%),linear-gradient(25deg,transparent 45%,#ffffff08 46%,transparent 47%);background-size:80px 80px;pointer-events:none}
+.hero-inner{position:relative;text-align:center;max-width:900px;margin:auto}.pill{display:inline-block;padding:8px 15px;border:1px solid #47dfff88;border-radius:30px;background:#062957cc;color:#9cf4ff;font-size:.82rem;font-weight:950;letter-spacing:1.3px;box-shadow:0 0 18px #00bfff33}
+h1{font-size:clamp(2.8rem,8vw,6.2rem);line-height:.95;letter-spacing:-3px;margin:22px 0 12px;font-weight:1000;text-transform:uppercase;text-shadow:0 5px 0 #092d66,0 9px 0 #03152e,0 0 30px #04c9ff88}
+h1 span{display:block;color:#10dfff;font-style:italic;-webkit-text-stroke:1px #e8ffff;text-shadow:0 5px 0 #0750a9,0 10px 0 #03152e,0 0 28px #00c8ff}
+.hero p{font-size:1.15rem;color:#d4e8ff;font-weight:650}.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;padding:13px 22px;border-radius:13px;background:linear-gradient(180deg,#21d9ff,#0877ed);border:2px solid #aaf7ff;color:white;font-weight:1000;text-transform:uppercase;box-shadow:0 5px 0 #06458c,0 0 24px #00c8ff66;transition:.18s}.btn:hover{transform:translateY(-3px);filter:brightness(1.13)}.btn.purple{background:linear-gradient(180deg,#bd4cff,#7025e9);border-color:#edb5ff;box-shadow:0 5px 0 #42128f,0 0 24px #9b35ff66}
+.hero-icons{display:flex;justify-content:center;gap:18px;margin-top:36px;flex-wrap:wrap}.game-icon{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-size:2.2rem;background:linear-gradient(145deg,#174d9d,#071c45);border:2px solid #38dfff;box-shadow:0 8px 0 #03132e,0 0 20px #00c8ff44;transform:rotate(-4deg)}.game-icon:nth-child(even){transform:rotate(5deg);border-color:#bd72ff}
+section{padding:35px 0}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-size:1.8rem;text-transform:uppercase;font-weight:1000;text-shadow:0 3px #03132e}.section-title .symbol{font-size:1.6rem}
+.layout{display:grid;grid-template-columns:1.5fr .85fr;gap:22px}.panel{background:linear-gradient(145deg,#0d2b60ee,#071735f5);border:2px solid #167de8;border-radius:20px;box-shadow:0 8px 0 #03132e,0 0 25px #087cff25;overflow:hidden}.panel-head{padding:15px 19px;background:linear-gradient(90deg,#6221c8,#192e82);border-bottom:2px solid #8e58ff;font-size:1.2rem;font-weight:1000;text-transform:uppercase}
+.feature{padding:18px}.feature-art{min-height:190px;border-radius:14px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 70% 20%,#42dfff,#1557c6 40%,#32106f 100%);border:2px solid #5ce7ff;font-size:clamp(2rem,5vw,4rem);font-weight:1000;font-style:italic;text-shadow:0 5px #082a68,0 0 18px #fff}.feature h3{margin:14px 0 5px;font-size:1.35rem}.feature p,.side p,.about p{color:var(--muted);margin:0 0 14px}
+.side{padding:18px}.side+.side{border-top:1px solid #2d66a9}.side h3{margin:0 0 9px;text-transform:uppercase}.side .btn{font-size:.85rem;padding:10px 14px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.game{padding:9px;background:linear-gradient(145deg,#123b7c,#081a3d);border:2px solid #246fc5;border-radius:17px;text-align:center;box-shadow:0 6px 0 #03132e;transition:.18s}.game:hover{transform:translateY(-5px);border-color:#00e5ff;box-shadow:0 8px 0 #03132e,0 0 20px #00bfff55}.game{font:inherit;color:inherit;cursor:pointer;width:100%}.game-art{height:105px;border-radius:10px;display:grid;place-items:center;font-size:2.8rem;background:linear-gradient(145deg,#218de9,#4820a3)}.game:nth-child(2) .game-art{background:linear-gradient(145deg,#9b5525,#45200f)}.game:nth-child(3) .game-art{background:linear-gradient(145deg,#39b85a,#126d91)}.game:nth-child(4) .game-art{background:linear-gradient(145deg,#ff78d0,#5639c6)}.game strong{display:block;padding:9px 0 3px;text-transform:uppercase}
+.about{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:center;padding:25px}.avatar{height:100px;border-radius:22px;display:grid;place-items:center;font-size:3.5rem;background:linear-gradient(145deg,#7a37ed,#04bde7);border:2px solid #c8a4ff;box-shadow:0 5px 0 #03132e}.about h2{margin:0 0 8px;text-transform:uppercase}
+.join{padding:30px;text-align:center;border-radius:20px;background:linear-gradient(110deg,#5b1bc4,#0866b9,#05a8c0);border:2px solid #b7f7ff;box-shadow:0 8px 0 #03132e,0 0 30px #00bfff33}.join h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:0 0 7px;text-transform:uppercase}.join p{color:#e2f5ff}
+footer{padding:25px 0;margin-top:35px;border-top:1px solid #1b5794;color:#aac6e9;background:#030b1b}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#010817dd;backdrop-filter:blur(7px);align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-card{position:relative;width:min(460px,100%);padding:30px;background:linear-gradient(145deg,#10366f,#071631);border:3px solid #00cfff;border-radius:22px;text-align:center;box-shadow:0 0 0 5px #6723c9,0 0 40px #00cfff77}.modal-card h2{margin:0 0 14px;font-size:2rem;text-transform:uppercase}.modal-card p{color:#d8eaff}.modal-card a{color:#00e5ff;font-weight:900;overflow-wrap:anywhere}.modal-close{position:absolute;right:13px;top:8px;border:0;background:none;color:white;font-size:2rem;cursor:pointer}
+@media(max-width:850px){.nav{padding:13px 0;flex-wrap:wrap}.layout{grid-template-columns:1fr}.games{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nav{justify-content:center}nav{width:100%;justify-content:center;flex-wrap:wrap;font-size:.85rem;gap:13px}.yt{padding:8px 12px}.hero{padding:48px 0}.about{grid-template-columns:1fr;text-align:center}.avatar{width:90px;margin:auto}.section-title{font-size:1.45rem}}
+
+.roblox-list{display:grid;gap:11px;margin-top:18px}
+.roblox-user{display:block;padding:12px 15px;border-radius:12px;background:linear-gradient(90deg,#173e83,#31206c);border:1px solid #6d9cff;color:#fff;font-weight:900;text-align:left;transition:.15s}
+.roblox-user:hover{background:linear-gradient(90deg,#087ec4,#6426b5);border-color:#9df4ff;transform:translateX(3px)}
+
+.account-area{position:relative;display:flex;align-items:center}
+.account-btn,.account-menu button{border:2px solid #8ceeff;background:linear-gradient(180deg,#7025e9,#321078);color:#fff;padding:10px 14px;border-radius:12px;font-weight:950;cursor:pointer;box-shadow:0 4px 0 #190849}
+.account-menu{position:absolute;right:0;top:calc(100% + 10px);min-width:190px;padding:12px;background:#071a3a;border:2px solid #00cfff;border-radius:14px;box-shadow:0 10px 30px #0009;z-index:20}
+.account-menu[hidden]{display:none}.account-menu span{display:block;padding:7px;color:#9cf4ff;font-weight:900}.account-menu button{display:block;width:100%;margin-top:8px;text-align:left}
+.auth-card{max-height:90vh;overflow:auto}.auth-form{display:grid;gap:11px;text-align:left;margin-top:16px}.auth-form label{font-weight:850;color:#cceaff}.auth-form input{width:100%;padding:12px;border-radius:10px;border:2px solid #328dd4;background:#06132e;color:#fff;font:inherit}.auth-form .btn{width:100%;cursor:pointer}.auth-links{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:13px}.auth-links button{background:none;border:0;color:#00e5ff;font-weight:900;cursor:pointer}.auth-message{min-height:22px;color:#aaf7ff;font-weight:800;font-size:.92rem}.profile-details{padding:14px;border-radius:12px;background:#06132e;text-align:left;overflow-wrap:anywhere}.role-admin{color:#ffe27a;font-weight:1000}.admin-panel{margin-top:14px;padding:14px;border:2px solid #f5cf54;border-radius:13px;background:#392b0d;color:#fff2b5;text-align:left}
+@media(max-width:850px){.account-area{margin:4px auto}.account-menu{right:50%;transform:translateX(50%)}}
+
+
+/* Diseño adaptable para móvil, tablet y ordenador */
+html{scroll-padding-top:95px;-webkit-text-size-adjust:100%}
+body{min-width:320px}
+img,video,iframe{max-width:100%;height:auto}
+button,a,input{touch-action:manipulation}
+button,.btn,.account-btn,.yt{min-height:44px}
+.wrap{width:min(1180px, calc(100% - 40px))}
+.nav{flex-wrap:wrap;padding:10px 0;row-gap:12px}
+.brand{flex:0 0 auto}
+nav{flex:1 1 520px;justify-content:center;flex-wrap:wrap}
+.account-area{flex:0 0 auto}
+.hero-inner{padding-inline:12px}
+.layout>*{min-width:0}
+.panel,.join,.modal-card{min-width:0}
+.auth-card{width:min(460px,100%);max-height:calc(100dvh - 28px);padding:clamp(18px,4vw,30px)}
+.auth-form input,.profile-details input{min-height:46px;font-size:16px}
+.auth-links button{min-height:40px;padding:8px 4px}
+@media (min-width:1100px){
+  .nav{min-height:82px;flex-wrap:nowrap}
+  nav{flex:0 1 auto;gap:clamp(12px,1.5vw,25px)}
+  .hero{padding:82px 0 64px}
+  section{padding:42px 0}
+}
+@media (max-width:850px){
+  .nav{justify-content:center}
+  .brand{width:100%;text-align:center;font-size:1.05rem}
+  nav{flex:1 1 100%;gap:8px 18px}
+  .account-area{margin:2px auto}
+  .layout{grid-template-columns:1fr}
+  .about{grid-template-columns:90px minmax(0,1fr)}
+  .modal{padding:14px}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 28px)}
+  header{position:sticky}
+  .nav{padding:10px 0;gap:9px}
+  .brand{font-size:1rem}
+  .brand b{font-size:1.08rem}
+  nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;font-size:.78rem;text-align:center}
+  nav a{padding:9px 3px;border:1px solid #1763a5;border-radius:9px;background:#08234b;white-space:nowrap}
+  .account-area{width:100%;justify-content:center}
+  .account-btn{width:min(100%,280px)}
+  .account-menu{left:50%;right:auto;transform:translateX(-50%);width:min(280px,calc(100vw - 32px))}
+  .yt{width:min(100%,280px);text-align:center;padding:11px 14px}
+  .hero{padding:42px 0 34px}
+  h1{font-size:clamp(2.35rem,12vw,3.8rem);letter-spacing:-1.5px;line-height:1}
+  .hero p{font-size:1rem;line-height:1.5}
+  .pill{font-size:.72rem;letter-spacing:.8px}
+  .actions{gap:12px;margin-top:22px}
+  .actions .btn{width:100%;max-width:310px}
+  .hero-icons{gap:12px;margin-top:25px}
+  .game-icon{width:58px;height:58px;font-size:1.7rem;border-radius:16px}
+  section{padding:25px 0}
+  .section-title{font-size:1.25rem;line-height:1.2}
+  .panel-head{padding:13px 15px;font-size:1rem}
+  .feature,.side{padding:14px}
+  .feature-art{min-height:145px;font-size:2.2rem}
+  .games{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .game{padding:7px;min-width:0}
+  .game-art{height:82px;font-size:2.25rem}
+  .about{grid-template-columns:1fr;text-align:center;padding:19px;gap:12px}
+  .avatar{width:78px;height:78px;font-size:2.7rem}
+  .join{padding:22px 15px}
+  .join .btn{width:100%;max-width:290px}
+  .foot{flex-direction:column;text-align:center;align-items:center;font-size:.88rem}
+  .modal{align-items:flex-end;padding:8px}
+  .modal-card{width:100%;max-width:460px;margin:0 auto;border-radius:20px 20px 14px 14px;padding:25px 17px 18px;max-height:calc(100dvh - 16px);overflow-y:auto}
+  .modal-card h2{font-size:1.45rem;padding:0 25px}
+  .auth-card{max-height:calc(100dvh - 16px)}
+  .auth-form{gap:9px}
+  .auth-links{display:grid;grid-template-columns:1fr;gap:4px}
+  .auth-links button{width:100%;text-align:center}
+  .profile-details{padding:12px}
+}
+@media (max-width:360px){
+  .wrap{width:calc(100% - 20px)}
+  nav{font-size:.72rem;gap:5px}
+  nav a{padding:8px 1px}
+  .games{gap:8px}
+  .game-art{height:72px}
+  .section-title{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio">👑 LOS BROS <b>MULTIJUEGOS</b></a>
+<nav><a href="#inicio">🏠 Inicio</a><a href="#juegos">🎮 Videojuegos</a><a href="#blog">📰 Blog</a><a href="#nosotros">⭐ Sobre nosotros</a><a href="#contacto" id="contactLink">✉️ Contacto</a></nav>
+<div class="account-area"><button class="account-btn" id="accountButton" type="button">🔑 Iniciar sesión</button><div class="account-menu" id="accountMenu" hidden><span id="accountGreeting"></span><button type="button" id="profileButton">👤 Mi perfil</button><button type="button" id="logoutButton">🚪 Cerrar sesión</button></div></div><a class="yt" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">▶ YouTube ↗</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-inner">
+<span class="pill">⚡ TU ZONA GAMER OFICIAL ⚡</span>
+<h1>LOS BROS <span>MULTIJUEGOS</span></h1>
+<p>🎮 ¡Juegos, diversión y mucho más! Bienvenido a nuestra aventura gamer.</p>
+<div class="actions"><a class="btn" href="#blog">🔥 Ver novedades</a><a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">▶ Ver el canal</a></div>
+<div class="hero-icons"><div class="game-icon">🎮</div><div class="game-icon">👾</div><div class="game-icon">🏆</div><div class="game-icon">🚀</div><div class="game-icon">⚡</div></div>
+</div></section>
+<div class="wrap">
+<div class="layout" id="blog">
+<section><h2 class="section-title"><span class="symbol">📢</span> Últimas noticias</h2>
+<article class="panel"><div class="panel-head">⭐ Novedades de Los Bros</div><div class="feature">
+<div class="feature-art">¡MODO GAMER<br>ACTIVADO! 🎮</div>
+<h3>¡Bienvenidos a nuestra web!</h3><p>Este es el punto de encuentro de Los Bros Multijuegos. Aquí compartiremos vídeos, novedades, juegos y noticias de nuestra comunidad.</p>
+<a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Ver vídeos →</a>
+</div></article></section>
+<aside><h2 class="section-title"><span class="symbol">🚀</span> Comunidad</h2>
+<div class="panel"><div class="panel-head">▶ Síguenos</div><div class="side"><h3>¡No te pierdas nada!</h3><p>Entra en nuestro canal y descubre los nuevos vídeos.</p><a class="btn" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Visitar YouTube ↗</a></div>
+<div class="side" id="nosotros"><h3>👑 Sobre nosotros</h3><p>Somos Los Bros Multijuegos, una comunidad que disfruta de los videojuegos y de compartir grandes momentos.</p></div></div></aside>
+</div>
+<section id="juegos"><h2 class="section-title"><span class="symbol">🎮</span> Nuestros videojuegos</h2>
+<div class="games">
+<div class="game"><div class="game-art">🪂</div><strong>Fortnite</strong></div>
+<button class="game roblox-trigger" id="robloxTrigger" type="button" aria-haspopup="dialog" aria-controls="robloxModal"><div class="game-art">🧱</div><strong>Roblox</strong></button>
+</div></section>
+<section><div class="panel about"><div class="avatar">👑</div><div><h2>¡Somos Los Bros Multijuegos!</h2><p>Un espacio para compartir nuestra pasión por los videojuegos, descubrir nuevos retos y divertirnos juntos. ¡Gracias por formar parte de esta aventura!</p></div></div></section>
+<section id="contacto"><div class="join"><h2>🏆 ¡Únete a la aventura!</h2><p>Visita nuestro canal y acompáñanos en cada partida.</p><a class="btn" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">¡Vamos al canal! ▶</a></div></section>
+</div></main>
+<footer><div class="wrap foot"><span>© 2026 Los Bros Multijuegos</span><span>🎮 Hecho para la comunidad gamer</span></div></footer>
+
+<div id="robloxModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="robloxTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeRoblox" aria-label="Cerrar">×</button>
+    <h2 id="robloxTitle">Nuestros Usuarios De Roblox</h2>
+    <div class="roblox-list">
+      <a class="roblox-user" href="https://www.roblox.com/es/users/8127700946/profile" target="_blank" rel="noopener">Markelmejejor ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/7276911969/profile" target="_blank" rel="noopener">Messi10inter74 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/9369591567/profile" target="_blank" rel="noopener">Rodrigoes273 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/11597760944/profile?friendshipSourceType=PlayerSearch" target="_blank" rel="noopener">oierelmejejor ↗</a>
+    </div>
+  </div>
+</div>
+
+<div id="contactModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle"><div class="modal-card">
+<button class="modal-close" id="closeContact" aria-label="Cerrar">×</button><h2 id="contactTitle">✉️ Contacto</h2><p>Email:</p><a href="mailto:losbrosmultijuegos@gmail.com">losbrosmultijuegos@gmail.com</a>
+</div></div>
+
+<div id="authModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="modal-card auth-card">
+    <button class="modal-close" id="closeAuth" aria-label="Cerrar">×</button>
+    <h2 id="authTitle">🔑 Tu cuenta gamer</h2>
+    <p id="authIntro">Inicia sesión o crea tu cuenta de Los Bros Multijuegos.</p>
+    <form class="auth-form" id="authForm">
+      <label id="usernameLabel" for="authUsername" hidden>Nombre de usuario</label>
+      <input id="authUsername" type="text" autocomplete="username" maxlength="24" placeholder="Tu nombre de usuario" hidden>
+      <label for="authEmail">Email</label>
+      <input id="authEmail" type="email" autocomplete="email" required placeholder="tu@email.com">
+      <label for="authPassword" id="passwordLabel">Contraseña</label>
+      <input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="Tu contraseña">
+      <button class="btn" id="authSubmit" type="submit">Iniciar sesión</button>
+      <div class="auth-message" id="authMessage" role="status" aria-live="polite"></div>
+    </form>
+    <div class="auth-links">
+      <button type="button" id="showSignup">Crear cuenta</button>
+      <button type="button" id="showLogin">Iniciar sesión</button>
+      <button type="button" id="showRecovery">¿Olvidaste tu contraseña?</button>
+    </div>
+  </div>
+</div>
+
+<div id="profileModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+  <div class="modal-card auth-card">
+    <button class="modal-close" id="closeProfile" aria-label="Cerrar">×</button>
+    <h2 id="profileTitle">👤 Mi perfil</h2>
+    <div class="profile-details">
+      <p><strong>Usuario:</strong> <span id="profileUsername"></span></p>
+      <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+      <p><strong>Rol:</strong> <span id="profileRole"></span></p>
+      <label for="newUsername">Cambiar nombre de usuario</label>
+      <input id="newUsername" type="text" maxlength="24" placeholder="Nuevo nombre" style="width:100%;padding:11px;margin-top:8px;border-radius:9px">
+      <button class="btn" id="saveProfile" type="button" style="margin-top:12px">Guardar cambios</button>
+      <div class="auth-message" id="profileMessage" role="status"></div>
+    </div>
+    <div id="adminPanel" class="admin-panel" hidden>
+      <strong>👑 PANEL DE ADMINISTRADOR</strong>
+      <p>Tu cuenta tiene permisos de administrador.</p>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+
+// Supabase Auth: la publishable key es apta para el navegador.
+const SUPABASE_URL = 'https://bhqjastyfzfftojxpdco.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_ZcHdEYsrI_a7XM6AHMOljg__ZHitQBz';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+const authModal = document.getElementById('authModal');
+const profileModal = document.getElementById('profileModal');
+const accountButton = document.getElementById('accountButton');
+const accountMenu = document.getElementById('accountMenu');
+const authForm = document.getElementById('authForm');
+const authMessage = document.getElementById('authMessage');
+const authTitle = document.getElementById('authTitle');
+const authIntro = document.getElementById('authIntro');
+const authSubmit = document.getElementById('authSubmit');
+const authPassword = document.getElementById('authPassword');
+const passwordLabel = document.getElementById('passwordLabel');
+const usernameInput = document.getElementById('authUsername');
+const usernameLabel = document.getElementById('usernameLabel');
+let authMode = 'login';
+let currentUser = null;
+
+function openAuth(mode='login') {
+  setAuthMode(mode);
+  authModal.classList.add('open');
+  authModal.setAttribute('aria-hidden','false');
+  accountMenu.hidden = true;
+}
+function closeAuthModal() {
+  authModal.classList.remove('open');
+  authModal.setAttribute('aria-hidden','true');
+}
+function setAuthMode(mode) {
+  authMode = mode;
+  authMessage.textContent = '';
+  authPassword.value = '';
+  usernameInput.value = '';
+  const isSignup = mode === 'signup';
+  const isRecovery = mode === 'recovery';
+  usernameInput.hidden = !isSignup;
+  usernameLabel.hidden = !isSignup;
+  authPassword.hidden = isRecovery;
+  passwordLabel.hidden = isRecovery;
+  authPassword.required = !isRecovery;
+  document.getElementById('showSignup').hidden = isSignup || isRecovery;
+  document.getElementById('showLogin').hidden = mode === 'login';
+  document.getElementById('showRecovery').hidden = isRecovery || isSignup;
+  if (isSignup) {
+    authTitle.textContent = '⭐ Crear cuenta';
+    authIntro.textContent = 'Únete a la comunidad de Los Bros Multijuegos.';
+    authSubmit.textContent = 'Crear cuenta';
+  } else if (isRecovery) {
+    authTitle.textContent = '🔄 Recuperar contraseña';
+    authIntro.textContent = 'Te enviaremos un enlace para restablecer tu contraseña.';
+    authSubmit.textContent = 'Enviar enlace';
+  } else {
+    authTitle.textContent = '🔑 Iniciar sesión';
+    authIntro.textContent = 'Accede a tu cuenta de Los Bros Multijuegos.';
+    authSubmit.textContent = 'Iniciar sesión';
+  }
+}
+accountButton.addEventListener('click', () => {
+  if (currentUser) accountMenu.hidden = !accountMenu.hidden;
+  else openAuth('login');
+});
+document.getElementById('showSignup').addEventListener('click', () => setAuthMode('signup'));
+document.getElementById('showLogin').addEventListener('click', () => setAuthMode('login'));
+document.getElementById('showRecovery').addEventListener('click', () => setAuthMode('recovery'));
+document.getElementById('closeAuth').addEventListener('click', closeAuthModal);
+authModal.addEventListener('click', e => { if (e.target === authModal) closeAuthModal(); });
+
+authForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  authSubmit.disabled = true;
+  authMessage.textContent = 'Un momento...';
+  try {
+    const email = document.getElementById('authEmail').value.trim();
+    const password = authPassword.value;
+    if (authMode === 'signup') {
+      const username = usernameInput.value.trim();
+      if (!username) throw new Error('Escribe un nombre de usuario.');
+      const { data, error } = await supabaseClient.auth.signUp({
+        email, password, options: { data: { username } }
+      });
+      if (error) throw error;
+      if (data.session) {
+        authMessage.textContent = '¡Cuenta creada! Ya has iniciado sesión.';
+        await refreshAccount();
+        setTimeout(closeAuthModal, 900);
+      } else {
+        authMessage.textContent = '¡Registro enviado! Revisa tu email para confirmar la cuenta y después inicia sesión.';
+      }
+    } else if (authMode === 'recovery') {
+      const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
+        redirectTo: window.location.href.split('#')[0]
+      });
+      if (error) throw error;
+      authMessage.textContent = 'Si el email está registrado, recibirás un enlace para cambiar la contraseña.';
+    } else {
+      const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      authMessage.textContent = '¡Sesión iniciada!';
+      await refreshAccount();
+      setTimeout(closeAuthModal, 700);
+    }
+  } catch (error) {
+    authMessage.textContent = error.message || 'Ha ocurrido un error. Inténtalo de nuevo.';
+  } finally {
+    authSubmit.disabled = false;
+  }
+});
+
+async function refreshAccount() {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  currentUser = user;
+  if (!user) {
+    accountButton.textContent = '🔑 Iniciar sesión';
+    accountMenu.hidden = true;
+    return;
+  }
+  const { data: profile, error } = await supabaseClient
+    .from('profiles').select('username, role').eq('id', user.id).maybeSingle();
+  if (error) console.error('No se pudo cargar el perfil:', error.message);
+  const username = profile?.username || user.user_metadata?.username || user.email;
+  accountButton.textContent = '👤 ' + username;
+  document.getElementById('accountGreeting').textContent = '¡Hola, ' + username + '!';
+  document.getElementById('profileUsername').textContent = username;
+  document.getElementById('profileEmail').textContent = user.email || '';
+  const isAdmin = profile?.role === 'admin';
+  document.getElementById('profileRole').textContent = isAdmin ? '👑 Administrador' : '⭐ Usuario';
+  document.getElementById('profileRole').className = isAdmin ? 'role-admin' : '';
+  document.getElementById('adminPanel').hidden = !isAdmin;
+  document.getElementById('newUsername').value = username;
+}
+document.getElementById('profileButton').addEventListener('click', async () => {
+  accountMenu.hidden = true;
+  await refreshAccount();
+  profileModal.classList.add('open');
+  profileModal.setAttribute('aria-hidden','false');
+});
+document.getElementById('closeProfile').addEventListener('click', () => {
+  profileModal.classList.remove('open');
+  profileModal.setAttribute('aria-hidden','true');
+});
+profileModal.addEventListener('click', e => {
+  if (e.target === profileModal) {
+    profileModal.classList.remove('open');
+    profileModal.setAttribute('aria-hidden','true');
+  }
+});
+document.getElementById('saveProfile').addEventListener('click', async () => {
+  const message = document.getElementById('profileMessage');
+  const username = document.getElementById('newUsername').value.trim();
+  if (!username) { message.textContent = 'Escribe un nombre válido.'; return; }
+  if (username.length > 24) { message.textContent = 'Máximo 24 caracteres.'; return; }
+  const { error } = await supabaseClient.from('profiles')
+    .update({ username }).eq('id', currentUser.id);
+  if (error) {
+    message.textContent = error.code === '23505' ? 'Ese nombre ya está en uso.' : error.message;
+    return;
+  }
+  await supabaseClient.auth.updateUser({ data: { username } });
+  message.textContent = '¡Perfil actualizado!';
+  await refreshAccount();
+});
+document.getElementById('logoutButton').addEventListener('click', async () => {
+  const { error } = await supabaseClient.auth.signOut();
+  if (error) alert(error.message);
+  await refreshAccount();
+});
+supabaseClient.auth.onAuthStateChange((_event, session) => {
+  currentUser = session?.user || null;
+  refreshAccount();
+});
+refreshAccount();
+
+const robloxModal=document.getElementById('robloxModal');
+const robloxTrigger=document.getElementById('robloxTrigger');
+const closeRoblox=document.getElementById('closeRoblox');
+function openRoblox(){robloxModal.classList.add('open');robloxModal.setAttribute('aria-hidden','false');closeRoblox.focus()}
+function hideRoblox(){robloxModal.classList.remove('open');robloxModal.setAttribute('aria-hidden','true');robloxTrigger.focus()}
+robloxTrigger.addEventListener('click',openRoblox);
+closeRoblox.addEventListener('click',hideRoblox);
+robloxModal.addEventListener('click',e=>{if(e.target===robloxModal)hideRoblox()});
+
+const modal=document.getElementById('contactModal'),link=document.getElementById('contactLink'),close=document.getElementById('closeContact');
+function openModal(e){e.preventDefault();modal.classList.add('open');modal.setAttribute('aria-hidden','false');close.focus()}
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');link.focus()}
+link.addEventListener('click',openModal);close.addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();if(e.key==='Escape'&&robloxModal.classList.contains('open'))hideRoblox();if(e.key==='Escape'&&authModal.classList.contains('open'))closeAuthModal();if(e.key==='Escape'&&profileModal.classList.contains('open')){profileModal.classList.remove('open');profileModal.setAttribute('aria-hidden','true')}});
+</script>
+</body></html>
