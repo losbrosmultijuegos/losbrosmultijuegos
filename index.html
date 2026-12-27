@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Los Bros Multijuegos: videojuegos, vídeos, novedades y diversión.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Los Bros Multijuegos | Zona Gamer</title>
+<style>
+:root{--navy:#06132e;--deep:#081d45;--blue:#08baff;--cyan:#00e5ff;--purple:#8b35ff;--pink:#ed36ff;--white:#f7fbff;--muted:#c0d3f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--white);font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#174b9a 0,#091b3d 42%,#050d20 100%);overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1180px,93%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#04102aee;border-bottom:2px solid #087dff;box-shadow:0 6px 25px #008cff33;backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:1000;font-size:1.15rem;line-height:1.05;text-shadow:0 3px #001}.brand b{display:block;color:#00d9ff;font-size:1.2rem;font-style:italic;letter-spacing:1px}
+nav{display:flex;gap:clamp(10px,2.4vw,30px);align-items:center;font-weight:850}nav a{padding:10px 0;color:#e5f1ff;text-shadow:0 2px #001}nav a:hover{color:#00e5ff}
+.yt{background:#f01824;padding:11px 17px;border-radius:12px;box-shadow:0 5px 0 #970b18,0 0 22px #ff273b66;font-weight:950}
+.hero{position:relative;padding:70px 0 55px;overflow:hidden;background:linear-gradient(180deg,#0877df44,#071a3a00),radial-gradient(ellipse at 50% 25%,#12bfff55,transparent 58%)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(120deg,transparent 45%,#ffffff08 46%,transparent 47%),linear-gradient(25deg,transparent 45%,#ffffff08 46%,transparent 47%);background-size:80px 80px;pointer-events:none}
+.hero-inner{position:relative;text-align:center;max-width:900px;margin:auto}.pill{display:inline-block;padding:8px 15px;border:1px solid #47dfff88;border-radius:30px;background:#062957cc;color:#9cf4ff;font-size:.82rem;font-weight:950;letter-spacing:1.3px;box-shadow:0 0 18px #00bfff33}
+h1{font-size:clamp(2.8rem,8vw,6.2rem);line-height:.95;letter-spacing:-3px;margin:22px 0 12px;font-weight:1000;text-transform:uppercase;text-shadow:0 5px 0 #092d66,0 9px 0 #03152e,0 0 30px #04c9ff88}
+h1 span{display:block;color:#10dfff;font-style:italic;-webkit-text-stroke:1px #e8ffff;text-shadow:0 5px 0 #0750a9,0 10px 0 #03152e,0 0 28px #00c8ff}
+.hero p{font-size:1.15rem;color:#d4e8ff;font-weight:650}.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:27px}
+.btn{display:inline-block;padding:13px 22px;border-radius:13px;background:linear-gradient(180deg,#21d9ff,#0877ed);border:2px solid #aaf7ff;color:white;font-weight:1000;text-transform:uppercase;box-shadow:0 5px 0 #06458c,0 0 24px #00c8ff66;transition:.18s}.btn:hover{transform:translateY(-3px);filter:brightness(1.13)}.btn.purple{background:linear-gradient(180deg,#bd4cff,#7025e9);border-color:#edb5ff;box-shadow:0 5px 0 #42128f,0 0 24px #9b35ff66}
+.hero-icons{display:flex;justify-content:center;gap:18px;margin-top:36px;flex-wrap:wrap}.game-icon{width:76px;height:76px;border-radius:20px;display:grid;place-items:center;font-size:2.2rem;background:linear-gradient(145deg,#174d9d,#071c45);border:2px solid #38dfff;box-shadow:0 8px 0 #03132e,0 0 20px #00c8ff44;transform:rotate(-4deg)}.game-icon:nth-child(even){transform:rotate(5deg);border-color:#bd72ff}
+section{padding:35px 0}.section-title{display:flex;align-items:center;gap:12px;margin:0 0 20px;font-size:1.8rem;text-transform:uppercase;font-weight:1000;text-shadow:0 3px #03132e}.section-title .symbol{font-size:1.6rem}
+.layout{display:grid;grid-template-columns:1.5fr .85fr;gap:22px}.panel{background:linear-gradient(145deg,#0d2b60ee,#071735f5);border:2px solid #167de8;border-radius:20px;box-shadow:0 8px 0 #03132e,0 0 25px #087cff25;overflow:hidden}.panel-head{padding:15px 19px;background:linear-gradient(90deg,#6221c8,#192e82);border-bottom:2px solid #8e58ff;font-size:1.2rem;font-weight:1000;text-transform:uppercase}
+.feature{padding:18px}.feature-art{min-height:190px;border-radius:14px;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 70% 20%,#42dfff,#1557c6 40%,#32106f 100%);border:2px solid #5ce7ff;font-size:clamp(2rem,5vw,4rem);font-weight:1000;font-style:italic;text-shadow:0 5px #082a68,0 0 18px #fff}.feature h3{margin:14px 0 5px;font-size:1.35rem}.feature p,.side p,.about p{color:var(--muted);margin:0 0 14px}
+.side{padding:18px}.side+.side{border-top:1px solid #2d66a9}.side h3{margin:0 0 9px;text-transform:uppercase}.side .btn{font-size:.85rem;padding:10px 14px}
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.game{padding:9px;background:linear-gradient(145deg,#123b7c,#081a3d);border:2px solid #246fc5;border-radius:17px;text-align:center;box-shadow:0 6px 0 #03132e;transition:.18s}.game:hover{transform:translateY(-5px);border-color:#00e5ff;box-shadow:0 8px 0 #03132e,0 0 20px #00bfff55}.game{font:inherit;color:inherit;cursor:pointer;width:100%}.game-art{height:105px;border-radius:10px;display:grid;place-items:center;font-size:2.8rem;background:linear-gradient(145deg,#218de9,#4820a3)}.game:nth-child(2) .game-art{background:linear-gradient(145deg,#9b5525,#45200f)}.game:nth-child(3) .game-art{background:linear-gradient(145deg,#39b85a,#126d91)}.game:nth-child(4) .game-art{background:linear-gradient(145deg,#ff78d0,#5639c6)}.game strong{display:block;padding:9px 0 3px;text-transform:uppercase}
+.about{display:grid;grid-template-columns:100px 1fr;gap:20px;align-items:center;padding:25px}.avatar{height:100px;border-radius:22px;display:grid;place-items:center;font-size:3.5rem;background:linear-gradient(145deg,#7a37ed,#04bde7);border:2px solid #c8a4ff;box-shadow:0 5px 0 #03132e}.about h2{margin:0 0 8px;text-transform:uppercase}
+.join{padding:30px;text-align:center;border-radius:20px;background:linear-gradient(110deg,#5b1bc4,#0866b9,#05a8c0);border:2px solid #b7f7ff;box-shadow:0 8px 0 #03132e,0 0 30px #00bfff33}.join h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:0 0 7px;text-transform:uppercase}.join p{color:#e2f5ff}
+footer{padding:25px 0;margin-top:35px;border-top:1px solid #1b5794;color:#aac6e9;background:#030b1b}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#010817dd;backdrop-filter:blur(7px);align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.modal-card{position:relative;width:min(460px,100%);padding:30px;background:linear-gradient(145deg,#10366f,#071631);border:3px solid #00cfff;border-radius:22px;text-align:center;box-shadow:0 0 0 5px #6723c9,0 0 40px #00cfff77}.modal-card h2{margin:0 0 14px;font-size:2rem;text-transform:uppercase}.modal-card p{color:#d8eaff}.modal-card a{color:#00e5ff;font-weight:900;overflow-wrap:anywhere}.modal-close{position:absolute;right:13px;top:8px;border:0;background:none;color:white;font-size:2rem;cursor:pointer}
+.video-modal-card{width:min(900px,100%);max-height:92vh;overflow:auto;text-align:left;padding:26px}.video-frame-wrap{position:relative;width:100%;aspect-ratio:16/9;background:#020817;border:2px solid #00cfff;border-radius:14px;overflow:hidden}.video-frame-wrap iframe{width:100%;height:100%;border:0}
+.latest-video-preview{min-height:260px;aspect-ratio:16/9;width:100%;border:2px solid #00cfff;border-radius:14px;background:radial-gradient(circle at 75% 35%,#6520a8 0,transparent 38%),linear-gradient(135deg,#06142f,#102e60 55%,#090d25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;text-align:center;color:#fff!important;text-decoration:none;box-shadow:inset 0 0 35px #00bfff22;transition:transform .2s,box-shadow .2s}
+.latest-video-preview:hover{transform:translateY(-2px);box-shadow:0 0 25px #00cfff55}
+.latest-video-play{width:76px;height:76px;border-radius:22px;background:#f21d2f;display:grid;place-items:center;font-size:2rem;padding-left:5px;box-shadow:0 8px 25px #0008}
+.latest-video-preview strong{font-size:clamp(1.1rem,3vw,1.65rem);color:#00e5ff}
+.latest-video-preview span:not(.latest-video-play){max-width:480px;color:#d8eaff}
+.latest-video-preview small{background:#087ee8;padding:11px 20px;border-radius:12px;font-weight:900;color:#fff}.latest-video-note{margin:10px 0 0;color:#c0d3f4;font-size:.92rem}.video-modal-card .video-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px}.video-modal-card h2{text-align:center}.video-modal-card p{text-align:center}@media(max-width:560px){.video-modal-card{padding:18px}.video-modal-card h2{font-size:1.45rem}}\n@media(max-width:850px){.nav{padding:13px 0;flex-wrap:wrap}.layout{grid-template-columns:1fr}.games{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.nav{justify-content:center}nav{width:100%;justify-content:center;flex-wrap:wrap;font-size:.85rem;gap:13px}.yt{padding:8px 12px}.hero{padding:48px 0}.about{grid-template-columns:1fr;text-align:center}.avatar{width:90px;margin:auto}.section-title{font-size:1.45rem}}
+
+.roblox-list{display:grid;gap:11px;margin-top:18px}
+.roblox-user{display:block;padding:12px 15px;border-radius:12px;background:linear-gradient(90deg,#173e83,#31206c);border:1px solid #6d9cff;color:#fff;font-weight:900;text-align:left;transition:.15s}
+.roblox-user:hover{background:linear-gradient(90deg,#087ec4,#6426b5);border-color:#9df4ff;transform:translateX(3px)}
+
+.account-area{position:relative;display:flex;align-items:center}
+.account-btn,.account-menu button{border:2px solid #8ceeff;background:linear-gradient(180deg,#7025e9,#321078);color:#fff;padding:10px 14px;border-radius:12px;font-weight:950;cursor:pointer;box-shadow:0 4px 0 #190849}
+.account-menu{position:absolute;right:0;top:calc(100% + 10px);min-width:190px;padding:12px;background:#071a3a;border:2px solid #00cfff;border-radius:14px;box-shadow:0 10px 30px #0009;z-index:20}
+.account-menu[hidden]{display:none}.account-menu span{display:block;padding:7px;color:#9cf4ff;font-weight:900}.account-menu button{display:block;width:100%;margin-top:8px;text-align:left}
+.auth-card{max-height:90vh;overflow:auto}.auth-form{display:grid;gap:11px;text-align:left;margin-top:16px}.auth-form label{font-weight:850;color:#cceaff}.auth-form input{width:100%;padding:12px;border-radius:10px;border:2px solid #328dd4;background:#06132e;color:#fff;font:inherit}.auth-form .btn{width:100%;cursor:pointer}.auth-links{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:13px}.auth-links button{background:none;border:0;color:#00e5ff;font-weight:900;cursor:pointer}.auth-message{min-height:22px;color:#aaf7ff;font-weight:800;font-size:.92rem}.profile-details{padding:14px;border-radius:12px;background:#06132e;text-align:left;overflow-wrap:anywhere}.role-admin{color:#ffe27a;font-weight:1000}.admin-panel{margin-top:14px;padding:14px;border:2px solid #f5cf54;border-radius:13px;background:#392b0d;color:#fff2b5;text-align:left}
+@media(max-width:850px){.account-area{margin:4px auto}.account-menu{right:50%;transform:translateX(50%)}}
+
+
+/* Diseño adaptable para móvil, tablet y ordenador */
+html{scroll-padding-top:95px;-webkit-text-size-adjust:100%}
+body{min-width:320px}
+img,video,iframe{max-width:100%;height:auto}
+button,a,input{touch-action:manipulation}
+button,.btn,.account-btn,.yt{min-height:44px}
+.wrap{width:min(1180px, calc(100% - 40px))}
+.nav{flex-wrap:wrap;padding:10px 0;row-gap:12px}
+.brand{flex:0 0 auto}
+nav{flex:1 1 520px;justify-content:center;flex-wrap:wrap}
+.account-area{flex:0 0 auto}
+.hero-inner{padding-inline:12px}
+.layout>*{min-width:0}
+.panel,.join,.modal-card{min-width:0}
+.auth-card{width:min(460px,100%);max-height:calc(100dvh - 28px);padding:clamp(18px,4vw,30px)}
+.auth-form input,.profile-details input{min-height:46px;font-size:16px}
+.auth-links button{min-height:40px;padding:8px 4px}
+@media (min-width:1100px){
+  .nav{min-height:82px;flex-wrap:nowrap}
+  nav{flex:0 1 auto;gap:clamp(12px,1.5vw,25px)}
+  .hero{padding:82px 0 64px}
+  section{padding:42px 0}
+}
+@media (max-width:850px){
+  .nav{justify-content:center}
+  .brand{width:100%;text-align:center;font-size:1.05rem}
+  nav{flex:1 1 100%;gap:8px 18px}
+  .account-area{margin:2px auto}
+  .layout{grid-template-columns:1fr}
+  .about{grid-template-columns:90px minmax(0,1fr)}
+  .modal{padding:14px}
+}
+@media (max-width:560px){
+  .wrap{width:calc(100% - 28px)}
+  header{position:sticky}
+  .nav{padding:10px 0;gap:9px}
+  .brand{font-size:1rem}
+  .brand b{font-size:1.08rem}
+  nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;font-size:.78rem;text-align:center}
+  nav a{padding:9px 3px;border:1px solid #1763a5;border-radius:9px;background:#08234b;white-space:nowrap}
+  .account-area{width:100%;justify-content:center}
+  .account-btn{width:min(100%,280px)}
+  .account-menu{left:50%;right:auto;transform:translateX(-50%);width:min(280px,calc(100vw - 32px))}
+  .yt{width:min(100%,280px);text-align:center;padding:11px 14px}
+  .hero{padding:42px 0 34px}
+  h1{font-size:clamp(2.35rem,12vw,3.8rem);letter-spacing:-1.5px;line-height:1}
+  .hero p{font-size:1rem;line-height:1.5}
+  .pill{font-size:.72rem;letter-spacing:.8px}
+  .actions{gap:12px;margin-top:22px}
+  .actions .btn{width:100%;max-width:310px}
+  .hero-icons{gap:12px;margin-top:25px}
+  .game-icon{width:58px;height:58px;font-size:1.7rem;border-radius:16px}
+  section{padding:25px 0}
+  .section-title{font-size:1.25rem;line-height:1.2}
+  .panel-head{padding:13px 15px;font-size:1rem}
+  .feature,.side{padding:14px}
+  .feature-art{min-height:145px;font-size:2.2rem}
+  .games{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .game{padding:7px;min-width:0}
+  .game-art{height:82px;font-size:2.25rem}
+  .about{grid-template-columns:1fr;text-align:center;padding:19px;gap:12px}
+  .avatar{width:78px;height:78px;font-size:2.7rem}
+  .join{padding:22px 15px}
+  .join .btn{width:100%;max-width:290px}
+  .foot{flex-direction:column;text-align:center;align-items:center;font-size:.88rem}
+  .modal{align-items:flex-end;padding:8px}
+  .modal-card{width:100%;max-width:460px;margin:0 auto;border-radius:20px 20px 14px 14px;padding:25px 17px 18px;max-height:calc(100dvh - 16px);overflow-y:auto}
+  .modal-card h2{font-size:1.45rem;padding:0 25px}
+  .auth-card{max-height:calc(100dvh - 16px)}
+  .auth-form{gap:9px}
+  .auth-links{display:grid;grid-template-columns:1fr;gap:4px}
+  .auth-links button{width:100%;text-align:center}
+  .profile-details{padding:12px}
+}
+@media (max-width:360px){
+  .wrap{width:calc(100% - 20px)}
+  nav{font-size:.72rem;gap:5px}
+  nav a{padding:8px 1px}
+  .games{gap:8px}
+  .game-art{height:72px}
+  .section-title{font-size:1.12rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+
+/* Zona de minijuegos */
+.minigame-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.minigame-card{padding:18px;background:linear-gradient(145deg,#102f68,#071631);border:2px solid #278de9;border-radius:18px;box-shadow:0 6px 0 #03132e;text-align:center}
+.minigame-card h3{margin:4px 0 8px;text-transform:uppercase}
+.minigame-card p{color:var(--muted);min-height:44px}
+.minigame-display{min-height:55px;display:grid;place-items:center;margin:12px 0;padding:10px;border-radius:12px;background:#04102a;border:1px solid #2678bd;font-size:1.35rem;font-weight:1000}
+.minigame-card button{border:2px solid #aaf7ff;border-radius:11px;padding:10px 15px;background:linear-gradient(180deg,#21d9ff,#0877ed);color:#fff;font:inherit;font-weight:950;cursor:pointer;margin:4px}
+.minigame-card button:disabled{opacity:.55;cursor:not-allowed}
+.minigame-card input{width:90px;padding:10px;border-radius:9px;border:2px solid #328dd4;background:#06132e;color:#fff;font:inherit;text-align:center}
+.minigame-status{min-height:25px;color:#9cf4ff;font-weight:850}
+@media(max-width:850px){.minigame-grid{grid-template-columns:1fr}}
+
+
+.minigame-menu-card{width:min(1050px,100%);max-height:90vh;overflow-y:auto;text-align:left;padding:26px}
+.minigame-menu-heading{text-align:center;padding:4px 20px 20px}
+.minigame-menu-heading>span{font-size:2.8rem}
+.minigame-menu-heading h2{margin:5px 0;font-size:clamp(1.6rem,4vw,2.4rem);color:#9cf4ff}
+.minigame-menu-heading p{margin:5px 0 0}
+.minigame-menu-card .minigame-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.minigame-menu-card .minigame-card{min-width:0}
+@media(max-width:760px){.minigame-menu-card .minigame-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.minigame-menu-card{padding:18px 12px}.minigame-menu-card .minigame-grid{grid-template-columns:1fr}}
+
+
+/* Selector arcade: primero eliges, después juegas */
+.minigame-menu-card{width:min(1120px,100%);max-height:92vh;max-height:92dvh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:clamp(16px,3vw,28px)}
+.minigame-menu-heading{margin:0 auto 20px;max-width:720px}
+.minigame-menu-heading>span{font-size:2.6rem}
+.minigame-menu-heading p{margin:7px 0;color:#d8eaff}
+.minigame-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;text-align:center}
+.minigame-card{padding:16px;background:linear-gradient(145deg,#123b7c,#081a3d);border:2px solid #246fc5;border-radius:16px;box-shadow:0 5px 0 #03132e;min-width:0}
+.minigame-card h3{margin:7px 0;font-size:1.05rem;text-transform:uppercase}
+.minigame-card p{color:#c0d3f4;min-height:42px;margin:6px 0 12px;font-size:.9rem}
+.minigame-card .pick-launch{width:100%;margin-top:7px;background:linear-gradient(180deg,#21d9ff,#0877ed);border:2px solid #aaf7ff;color:white;border-radius:10px;padding:10px;font-weight:1000;cursor:pointer}
+.minigame-card .game-play-area{display:none;margin-top:12px;padding-top:12px;border-top:1px solid #3676b9}
+.minigame-card.selected{grid-column:1/-1;max-width:760px;width:100%;justify-self:center;padding:clamp(16px,4vw,30px)}
+.minigame-card.selected .game-play-area{display:block}
+.minigame-card.selected .pick-launch{display:none}
+.minigame-card.selected p{min-height:0}
+.minigame-back{display:none;margin:0 auto 16px;padding:10px 18px;border:2px solid #aaf7ff;border-radius:11px;background:#5720ae;color:#fff;font-weight:950;cursor:pointer}
+.minigame-menu-card.playing .minigame-back{display:block}
+.minigame-menu-card.playing .minigame-grid{grid-template-columns:1fr}
+.minigame-menu-card.playing .minigame-card:not(.selected){display:none}
+.minigame-card button,.minigame-card input{margin:4px;max-width:100%}
+.minigame-card input{width:min(100%,240px);padding:10px;border-radius:9px;border:1px solid #57caff;background:#06132e;color:white;font:inherit}
+.minigame-display{margin:10px auto;padding:12px;border-radius:10px;background:#06132e;border:1px solid #267bc2;font-size:1.2rem;font-weight:950}
+.minigame-status{margin-top:10px;color:#aaf7ff;font-weight:850}
+@media(max-width:760px){.minigame-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.minigame-card{padding:12px}}
+@media(max-width:480px){.minigame-grid{grid-template-columns:1fr}.minigame-card p{min-height:0}.minigame-menu-card{width:100%;height:100%;max-height:100dvh;border-radius:0;padding:calc(58px + env(safe-area-inset-top)) 12px calc(18px + env(safe-area-inset-bottom));}.minigame-menu-card .modal-close{position:fixed;top:calc(8px + env(safe-area-inset-top));right:14px;z-index:5;background:#071631;border:2px solid #00cfff;border-radius:50%;width:42px;height:42px;line-height:1}.minigame-menu-card .minigame-back{position:sticky;top:4px;z-index:4;width:100%;margin:0 auto 14px;box-shadow:0 4px 12px #0008}.minigame-menu-card.playing .minigame-back{display:block}.minigame-menu-card .minigame-card.selected{max-width:100%;padding:16px 10px}.minigame-menu-card .minigame-card button{min-height:44px}}
+
+
+
+/* Sistema de puntos y tienda */
+.account-menu{min-width:235px}
+.account-menu button{width:100%;margin-top:7px}
+.points-line{font-size:1.15rem;color:#ffe27a}
+#profileUsername{font-weight:950}
+.shop-modal-card{max-width:620px}
+.shop-section{margin:18px 0;padding:15px;border:1px solid #ffffff2b;border-radius:16px;background:#ffffff0b}
+.emoji-grid,.color-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:9px;margin-top:12px}
+.emoji-choice,.color-choice{min-height:44px;border:2px solid #ffffff30;border-radius:12px;background:#102957;color:white;font-size:1.45rem;cursor:pointer}
+.color-choice{height:38px;min-height:38px}
+.emoji-choice:hover,.color-choice:hover{outline:2px solid #a76bff}
+.reward-modal .modal-card{text-align:center;max-width:520px}
+.reward-modal h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.2}
+.reward-login{background:#873cff!important;color:white!important;border:0!important;padding:14px 28px!important;border-radius:13px!important;font-weight:900}
+.shop-note{color:#c7d9ff;font-size:.92rem}
+@media(max-width:480px){.emoji-grid,.color-grid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+/* Confirmación visible de puntos guardados */
+.points-toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translate(-50%,18px);z-index:9999;max-width:calc(100vw - 28px);padding:12px 18px;border:2px solid #65e6a5;border-radius:14px;background:#082b24;color:#eafff3;font-weight:900;text-align:center;box-shadow:0 8px 28px #0008;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.points-toast.visible{opacity:1;transform:translate(-50%,0)}
+.points-toast.error{border-color:#ff7373;background:#3a1018;color:#fff}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#inicio">👑 LOS BROS <b>MULTIJUEGOS</b></a>
+<nav><a href="#inicio">🏠 Inicio</a><a href="#juegos">🎮 Videojuegos</a><a href="#minijuegos" id="minigamesLink">🕹️ Minijuegos</a><a href="#blog">📰 Blog</a><a href="#nosotros">⭐ Sobre nosotros</a><a href="#contacto" id="contactLink">✉️ Contacto</a></nav>
+<div class="account-area"><button class="account-btn" id="accountButton" type="button">🔑 Iniciar sesión</button><div class="account-menu" id="accountMenu" hidden><span id="accountGreeting"></span><button type="button" id="profileButton">👤 Mi perfil</button><button type="button" id="shopButton">🛍️ Tienda</button><div class="shop-inline"><button type="button" id="nameColorButton">🎨 Color de nombre de usuario</button></div><button type="button" id="logoutButton">🚪 Cerrar sesión</button></div></div><a class="yt" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">▶ YouTube ↗</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-inner">
+<span class="pill">⚡ TU ZONA GAMER OFICIAL ⚡</span>
+<h1>LOS BROS <span>MULTIJUEGOS</span></h1>
+<p>🎮 ¡Juegos, diversión y mucho más! Bienvenido a nuestra aventura gamer.</p>
+<div class="actions"><a class="btn" href="#blog">🔥 Ver novedades</a><a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">▶ Ver el canal</a></div>
+<div class="hero-icons"><div class="game-icon">🎮</div><div class="game-icon">👾</div><div class="game-icon">🏆</div><div class="game-icon">🚀</div><div class="game-icon">⚡</div></div>
+</div></section>
+<div class="wrap">
+<div class="layout" id="blog">
+<section><h2 class="section-title"><span class="symbol">📢</span> Últimas noticias</h2>
+<article class="panel"><div class="panel-head">⭐ Novedades de Los Bros</div><div class="feature">
+<div class="feature-art">¡MODO GAMER<br>ACTIVADO! 🎮</div>
+<h3>¡Bienvenidos a nuestra web!</h3><p>Este es el punto de encuentro de Los Bros Multijuegos. Aquí compartiremos vídeos, novedades, juegos y noticias de nuestra comunidad.</p>
+<a class="btn purple" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Ver vídeos →</a>
+</div></article></section>
+<aside><h2 class="section-title"><span class="symbol">🚀</span> Comunidad</h2>
+<div class="panel"><div class="panel-head">▶ Síguenos</div><div class="side"><h3>¡No te pierdas nada!</h3><p>Entra en nuestro canal y descubre los nuevos vídeos.</p><a class="btn" href="https://www.youtube.com/@LosBrosMultijuegos" target="_blank" rel="noopener">Visitar YouTube ↗</a></div>
+<div class="side" id="nosotros"><h3>👑 Sobre nosotros</h3><p>Somos Los Bros Multijuegos, una comunidad que disfruta de los videojuegos y de compartir grandes momentos.</p></div></div></aside>
+</div>
+<section id="juegos"><h2 class="section-title"><span class="symbol">🎮</span> Nuestros videojuegos</h2>
+<div class="games">
+<div class="game"><div class="game-art">🪂</div><strong>Fortnite</strong></div>
+<button class="game roblox-trigger" id="robloxTrigger" type="button" aria-haspopup="dialog" aria-controls="robloxModal"><div class="game-art">🧱</div><strong>Roblox</strong></button>
+</div></section>
+
+
+
+<section><div class="panel about"><div class="avatar">👑</div><div><h2>¡Somos Los Bros Multijuegos!</h2><p>Un espacio para compartir nuestra pasión por los videojuegos, descubrir nuevos retos y divertirnos juntos. ¡Gracias por formar parte de esta aventura!</p></div></div></section>
+<section id="contacto"><div class="join"><h2>🏆 ¡Únete a la aventura!</h2><p>Visita nuestro canal y acompáñanos en cada partida.</p><button class="btn" id="latestVideoOpen" type="button">📹 Último Video</button></div></section>
+</div></main>
+<footer><div class="wrap foot"><span>© 2026 Los Bros Multijuegos</span><span>🎮 Hecho para la comunidad gamer</span></div></footer>
+<div id="latestVideoModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="latestVideoTitle">
+  <div class="modal-card video-modal-card">
+    <button class="modal-close" id="latestVideoClose" type="button" aria-label="Cerrar">×</button>
+    <h2 id="latestVideoTitle">📹 Último vídeo de Los Bros</h2>
+    <p>Los últimos vídeos de <strong>@LosBrosMultijuegos</strong></p>
+    <div class="video-frame-wrap">
+      <iframe
+        id="latestVideoFrame"
+        src="https://www.youtube.com/embed/3jdSFVTuX1o"
+        title="Último vídeo de Los Bros Multijuegos"
+        loading="lazy"
+        referrerpolicy="origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+    <p class="latest-video-note">Reproduciendo el último vídeo compartido de Los Bros Multijuegos.</p>
+    <div class="video-actions">
+      <a class="btn" id="latestVideoLink" href="https://www.youtube.com/shorts/3jdSFVTuX1o" target="_blank" rel="noopener noreferrer">Ver vídeo en YouTube ↗</a>
+    </div>
+  </div>
+</div>
+
+
+<div id="minigamesModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="minigamesTitle">
+  <div class="modal-card minigame-menu-card">
+    <button class="modal-close" id="closeMinigames" type="button" aria-label="Cerrar">×</button>
+    <div class="minigame-menu-heading">
+      <span>🕹️</span>
+      <h2 id="minigamesTitle">ARCADE LOS BROS</h2>
+      <p>¡Elige un minijuego y demuestra lo que vales!</p>
+    </div>
+    <button class="minigame-back" id="minigameBack" type="button">← VOLVER A ELEGIR</button>
+    <div class="minigame-grid">
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">⚡</div><h3>Reacción rápida</h3>
+        <p>Pulsa todo lo rápido que puedas durante 10 segundos.</p>
+        <div class="minigame-display" id="clickScore">0 puntos</div>
+        <button id="clickStart" type="button">¡Empezar!</button>
+        <button id="clickButton" type="button" disabled>¡PULSA!</button>
+        <div class="minigame-status" id="clickStatus" aria-live="polite">¿Cuántos puntos conseguirás?</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🔢</div><h3>Adivina el número</h3>
+        <p>Descubre el número secreto del 1 al 20.</p>
+        <div class="minigame-display" id="guessDisplay">❓ Número secreto</div>
+        <input id="guessInput" type="number" min="1" max="20" inputmode="numeric" aria-label="Tu número" placeholder="1-20">
+        <button id="guessButton" type="button">Probar</button>
+        <button id="guessReset" type="button">Reiniciar</button>
+        <div class="minigame-status" id="guessStatus" aria-live="polite">¡Haz tu primer intento!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">✊</div><h3>Piedra, papel o tijera</h3>
+        <p>Compite contra la máquina.</p>
+        <div class="minigame-display" id="rpsDisplay">¡A jugar!</div>
+        <div>
+          <button type="button" data-rps="Piedra">✊ Piedra</button>
+          <button type="button" data-rps="Papel">✋ Papel</button>
+          <button type="button" data-rps="Tijera">✌️ Tijera</button>
+        </div>
+        <div class="minigame-status" id="rpsStatus" aria-live="polite">¡Elige una opción!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🎲</div><h3>Lanza el dado</h3>
+        <p>Tira el dado y descubre qué número te toca.</p>
+        <div class="minigame-display" id="diceDisplay">🎲</div>
+        <button id="diceButton" type="button">Lanzar dado</button>
+        <div class="minigame-status" id="diceStatus" aria-live="polite">¡A ver qué sale!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🪙</div><h3>Cara o cruz</h3>
+        <p>Elige cara o cruz y lanza la moneda.</p>
+        <div class="minigame-display" id="coinDisplay">🪙</div>
+        <button type="button" data-coin="Cara">Cara</button>
+        <button type="button" data-coin="Cruz">Cruz</button>
+        <div class="minigame-status" id="coinStatus" aria-live="polite">¿Acertarás?</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🧠</div><h3>Reto matemático</h3>
+        <p>Resuelve la operación lo más rápido posible.</p>
+        <div class="minigame-display" id="mathQuestion">¿Listo?</div>
+        <input id="mathAnswer" type="number" inputmode="numeric" aria-label="Respuesta matemática" placeholder="Respuesta">
+        <button id="mathCheck" type="button">Comprobar</button>
+        <button id="mathNew" type="button">Otra pregunta</button>
+        <div class="minigame-status" id="mathStatus" aria-live="polite">¡Consigue una buena racha!</div>
+      </article>
+
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🔺</div><h3>Mayor o menor</h3>
+        <p>Di si la siguiente carta será mayor o menor.</p>
+        <div class="minigame-display" id="higherDisplay">🂠 Carta: 7</div>
+        <button type="button" data-extra="higher" data-choice="mayor">Mayor</button>
+        <button type="button" data-extra="higher" data-choice="menor">Menor</button>
+        <div class="minigame-status" id="higherStatus">¡Adivina la siguiente!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">⌨️</div><h3>Dedos rápidos</h3>
+        <p>Escribe la palabra que aparece tantas veces como puedas en 15 segundos.</p>
+        <div class="minigame-display" id="typingWord">PULSA EMPEZAR</div>
+        <input id="typingInput" type="text" aria-label="Escribe la palabra" placeholder="Escribe aquí" autocomplete="off">
+        <button type="button" id="typingStart">Empezar (15s)</button>
+        <div class="minigame-status" id="typingStatus">Puntos: 0</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🎨</div><h3>Color correcto</h3>
+        <p>¡Pulsa el botón del color que indica el texto!</p>
+        <div class="minigame-display" id="colorDisplay">¿Preparado?</div>
+        <div id="colorButtons">
+          <button type="button" data-color="rojo">Rojo</button><button type="button" data-color="azul">Azul</button>
+          <button type="button" data-color="verde">Verde</button><button type="button" data-color="amarillo">Amarillo</button>
+        </div>
+        <div class="minigame-status" id="colorStatus">Aciertos: 0</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🎯</div><h3>Objetivo 20</h3>
+        <p>Suma números sin pasarte de 20. ¡Acércate todo lo posible!</p>
+        <div class="minigame-display" id="targetDisplay">Total: 0 / 20</div>
+        <button type="button" id="targetAdd">Sumar número</button><button type="button" id="targetReset">Reiniciar</button>
+        <div class="minigame-status" id="targetStatus">¡Intenta llegar a 20!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🔢</div><h3>Par o impar</h3>
+        <p>¿El número que sale será par o impar?</p>
+        <div class="minigame-display" id="evenDisplay">❓</div>
+        <button type="button" data-extra="even" data-choice="par">Par</button><button type="button" data-extra="even" data-choice="impar">Impar</button>
+        <div class="minigame-status" id="evenStatus">Adivina y suma puntos.</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🔤</div><h3>Palabra revuelta</h3>
+        <p>Ordena las letras y descubre la palabra.</p>
+        <div class="minigame-display" id="scrambleDisplay">---</div>
+        <input id="scrambleInput" type="text" aria-label="Palabra ordenada" placeholder="Tu respuesta">
+        <button type="button" id="scrambleCheck">Comprobar</button><button type="button" id="scrambleNew">Otra palabra</button>
+        <div class="minigame-status" id="scrambleStatus">¡A jugar!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">⏱️</div><h3>Reto de 5 segundos</h3>
+        <p>Responde antes de que termine la cuenta atrás.</p>
+        <div class="minigame-display" id="fiveDisplay">¿Cuánto es 3 + 4?</div>
+        <input id="fiveInput" type="number" aria-label="Respuesta del reto" placeholder="Respuesta">
+        <button type="button" id="fiveStart">Empezar reto</button><button type="button" id="fiveCheck">Responder</button>
+        <div class="minigame-status" id="fiveStatus">¡Tienes 5 segundos!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🧩</div><h3>Ordena los números</h3>
+        <p>Pulsa los números de menor a mayor.</p>
+        <div class="minigame-display" id="orderDisplay">Pulsa para mezclar</div>
+        <div id="orderButtons"></div>
+        <button type="button" id="orderNew">Nueva ronda</button>
+        <div class="minigame-status" id="orderStatus">¡Ordénalos!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🐾</div><h3>¿Qué animal es?</h3>
+        <p>Adivina el animal por su sonido.</p>
+        <div class="minigame-display" id="animalDisplay">🔊 ¿Quién hace este sonido?</div>
+        <button type="button" id="animalHear">Escuchar pista</button>
+        <div id="animalChoices"></div>
+        <div class="minigame-status" id="animalStatus">¡Elige el animal!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">✖️</div><h3>Multiplicación exprés</h3>
+        <p>Resuelve multiplicaciones contra el reloj.</p>
+        <div class="minigame-display" id="multDisplay">Pulsa empezar</div>
+        <input id="multInput" type="number" aria-label="Resultado de multiplicación" placeholder="Resultado">
+        <button type="button" id="multStart">Empezar</button><button type="button" id="multCheck">Comprobar</button>
+        <div class="minigame-status" id="multStatus">Puntos: 0</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🚪</div><h3>Puerta misteriosa</h3>
+        <p>Elige una puerta. ¿Premio o sorpresa?</p>
+        <div class="minigame-display" id="doorDisplay">🚪 🚪 🚪</div>
+        <button type="button" data-extra="door" data-choice="0">Puerta 1</button>
+        <button type="button" data-extra="door" data-choice="1">Puerta 2</button>
+        <button type="button" data-extra="door" data-choice="2">Puerta 3</button>
+        <div class="minigame-status" id="doorStatus">¡Elige tu puerta!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🌍</div><h3>Mini trivial</h3>
+        <p>Contesta preguntas de cultura general.</p>
+        <div class="minigame-display" id="triviaDisplay">¿Cuál es el planeta rojo?</div>
+        <div id="triviaChoices"></div>
+        <div class="minigame-status" id="triviaStatus">¡Pon a prueba tus conocimientos!</div>
+      </article>
+      <article class="minigame-card">
+        <div style="font-size:2.5rem">🟢</div><h3>¡No pulses!</h3>
+        <p>¡No pulses el botón verde! Evita la tentación.</p>
+        <div class="minigame-display" id="dontDisplay">Aguanta 10 segundos...</div>
+        <button type="button" id="dontStart">Empezar</button>
+        <button type="button" id="dontPress" style="background:#13a84b" disabled>¡NO PULSES!</button>
+        <div class="minigame-status" id="dontStatus">¿Podrás resistirte?</div>
+      </article>
+    </div>
+  </div>
+</div>
+
+
+<div id="robloxModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="robloxTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeRoblox" aria-label="Cerrar">×</button>
+    <h2 id="robloxTitle">Nuestros Usuarios De Roblox</h2>
+    <div class="roblox-list">
+      <a class="roblox-user" href="https://www.roblox.com/es/users/8127700946/profile" target="_blank" rel="noopener">Markelmejejor ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/7276911969/profile" target="_blank" rel="noopener">Messi10inter74 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/9369591567/profile" target="_blank" rel="noopener">Rodrigoes273 ↗</a>
+      <a class="roblox-user" href="https://www.roblox.com/es/users/11597760944/profile?friendshipSourceType=PlayerSearch" target="_blank" rel="noopener">oierelmejejor ↗</a>
+    </div>
+  </div>
+</div>
+
+<div id="contactModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle"><div class="modal-card">
+<button class="modal-close" id="closeContact" aria-label="Cerrar">×</button><h2 id="contactTitle">✉️ Contacto</h2><p>Email:</p><a href="mailto:losbrosmultijuegos@gmail.com">losbrosmultijuegos@gmail.com</a>
+</div></div>
+
+<div id="authModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+  <div class="modal-card auth-card">
+    <button class="modal-close" id="closeAuth" aria-label="Cerrar">×</button>
+    <h2 id="authTitle">🔑 Tu cuenta gamer</h2>
+    <p id="authIntro">Inicia sesión o crea tu cuenta de Los Bros Multijuegos.</p>
+    <form class="auth-form" id="authForm">
+      <label id="usernameLabel" for="authUsername" hidden>Nombre de usuario</label>
+      <input id="authUsername" type="text" autocomplete="username" maxlength="24" placeholder="Tu nombre de usuario" hidden>
+      <label for="authEmail">Email</label>
+      <input id="authEmail" type="email" autocomplete="email" required placeholder="tu@email.com">
+      <label for="authPassword" id="passwordLabel">Contraseña</label>
+      <input id="authPassword" type="password" autocomplete="current-password" minlength="6" placeholder="Tu contraseña">
+      <button class="btn" id="authSubmit" type="submit">Iniciar sesión</button>
+      <div class="auth-message" id="authMessage" role="status" aria-live="polite"></div>
+    </form>
+    <div class="auth-links">
+      <button type="button" id="showSignup">Crear cuenta</button>
+      <button type="button" id="showLogin">Iniciar sesión</button>
+      <button type="button" id="showRecovery">¿Olvidaste tu contraseña?</button>
+    </div>
+  </div>
+</div>
+
+<div id="profileModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+  <div class="modal-card auth-card">
+    <button class="modal-close" id="closeProfile" aria-label="Cerrar">×</button>
+    <h2 id="profileTitle">👤 Mi perfil</h2>
+    <div class="profile-details">
+      <p><strong>Usuario:</strong> <span id="profileUsername"></span></p>
+      <p><strong>Email:</strong> <span id="profileEmail"></span></p>
+      <p><strong>Rol:</strong> <span id="profileRole"></span></p>
+      <p class="points-line"><strong>⭐ Puntos:</strong> <span id="profilePoints">0</span></p>
+      <p><strong>Icono:</strong> <span id="profileAvatar">😀</span></p>
+      <label for="newUsername">Cambiar nombre de usuario</label>
+      <input id="newUsername" type="text" maxlength="24" placeholder="Nuevo nombre" style="width:100%;padding:11px;margin-top:8px;border-radius:9px">
+      <button class="btn" id="saveProfile" type="button" style="margin-top:12px">Guardar cambios</button>
+      <div class="auth-message" id="profileMessage" role="status"></div>
+    </div>
+    <div id="adminPanel" class="admin-panel" hidden>
+      <strong>👑 PANEL DE ADMINISTRADOR</strong>
+      <p>Tu cuenta tiene permisos de administrador.</p>
+    </div>
+  </div>
+</div>
+
+
+<div id="shopModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+ <div class="modal-card auth-card shop-modal-card">
+  <button class="modal-close" id="closeShop" aria-label="Cerrar">×</button>
+  <h2>🛍️ Tienda Los Bros</h2>
+  <p>⭐ Tus puntos: <strong id="shopPoints">0</strong></p>
+  <section class="shop-section">
+   <h3>😀 Cambiar Foto De Perfil</h3>
+   <p class="shop-note">Elige un emoji por 10 puntos.</p>
+   <div class="emoji-grid" id="emojiGrid"></div>
+  </section>
+  <section class="shop-section">
+   <h3>🎨 Color De Nombre De Usuario</h3>
+   <p class="shop-note">Elige un color por 10 puntos.</p>
+   <div class="color-grid" id="colorGrid"></div>
+  </section>
+  <p id="shopMessage" role="status" aria-live="polite"></p>
+ </div>
+</div>
+<div id="rewardLoginModal" class="modal reward-modal" aria-hidden="true" role="dialog" aria-modal="true">
+ <div class="modal-card auth-card">
+  <h2>Si Quieres Que Se Cuenten Los Puntos Inicia Sesión O Registrate</h2>
+  <button type="button" class="reward-login" id="rewardLoginButton">🔑 Iniciar sesión</button>
+ </div>
+</div>
+\n<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+
+
+
+// Menú arcade de minijuegos
+const minigamesModal = document.getElementById('minigamesModal');
+const minigamesLink = document.getElementById('minigamesLink');
+const closeMinigames = document.getElementById('closeMinigames');
+function openMinigames(e) {
+  if (e) e.preventDefault();
+  minigamesModal.classList.add('open');
+  minigamesModal.setAttribute('aria-hidden', 'false');
+  closeMinigames.focus();
+}
+function hideMinigames() {
+  minigamesModal.classList.remove('open');
+  minigamesModal.setAttribute('aria-hidden', 'true');
+  minigamesLink.focus();
+}
+minigamesLink.addEventListener('click', openMinigames);
+closeMinigames.addEventListener('click', hideMinigames);
+minigamesModal.addEventListener('click', e => {
+  if (e.target === minigamesModal) hideMinigames();
+});
+
+// 1. Reacción rápida
+let clickCount = 0, clickTimer = null, clickActive = false;
+const clickScore = document.getElementById('clickScore');
+const clickStart = document.getElementById('clickStart');
+const clickButton = document.getElementById('clickButton');
+const clickStatus = document.getElementById('clickStatus');
+clickStart.addEventListener('click', () => {
+  clearInterval(clickTimer);
+  clickCount = 0; clickActive = true;
+  clickScore.textContent = '0 puntos';
+  clickStatus.textContent = '¡Ya! ¡Pulsa rápido!';
+  clickButton.disabled = false;
+  clickStart.disabled = true;
+  let seconds = 10;
+  clickStart.textContent = 'Tiempo: ' + seconds + 's';
+  clickTimer = setInterval(() => {
+    seconds--;
+    clickStart.textContent = 'Tiempo: ' + seconds + 's';
+    if (seconds <= 0) {
+      clearInterval(clickTimer); clickActive = false;
+      clickButton.disabled = true; clickStart.disabled = false;
+      clickStart.textContent = 'Jugar otra vez';
+      clickStatus.textContent = '¡Has conseguido ' + clickCount + ' puntos!';
+    }
+  }, 1000);
+});
+clickButton.addEventListener('click', () => {
+  if (!clickActive) return;
+  clickCount++;
+  clickScore.textContent = clickCount + (clickCount === 1 ? ' punto' : ' puntos');
+});
+
+// 2. Adivina el número
+let secretNumber = Math.floor(Math.random() * 20) + 1, guessFinished = false;
+const guessInput = document.getElementById('guessInput');
+const guessStatus = document.getElementById('guessStatus');
+function resetGuess() {
+  secretNumber = Math.floor(Math.random() * 20) + 1;
+  guessFinished = false; guessInput.value = '';
+  document.getElementById('guessDisplay').textContent = '❓ Número secreto';
+  guessStatus.textContent = '¡Haz tu primer intento!';
+}
+document.getElementById('guessButton').addEventListener('click', () => {
+  if (guessFinished) { guessStatus.textContent = 'Pulsa Reiniciar para jugar otra vez.'; return; }
+  const value = Number(guessInput.value);
+  if (!Number.isInteger(value) || value < 1 || value > 20) {
+    guessStatus.textContent = 'Escribe un número del 1 al 20.'; return;
+  }
+  if (value === secretNumber) {
+    guessFinished = true;
+    document.getElementById('guessDisplay').textContent = '🎉 ¡Correcto!';
+    guessStatus.textContent = '¡Lo has adivinado! ¡Bien jugado!';
+  } else guessStatus.textContent = value < secretNumber ? 'Prueba con uno más alto ⬆️' : 'Prueba con uno más bajo ⬇️';
+});
+document.getElementById('guessReset').addEventListener('click', resetGuess);
+guessInput.addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('guessButton').click(); });
+
+// 3. Piedra, papel o tijera
+document.querySelectorAll('[data-rps]').forEach(button => {
+  button.addEventListener('click', () => {
+    const choices = ['Piedra', 'Papel', 'Tijera'];
+    const userChoice = button.dataset.rps;
+    const computerChoice = choices[Math.floor(Math.random() * choices.length)];
+    let result;
+    if (userChoice === computerChoice) result = '¡Empate!';
+    else if ((userChoice === 'Piedra' && computerChoice === 'Tijera') ||
+             (userChoice === 'Papel' && computerChoice === 'Piedra') ||
+             (userChoice === 'Tijera' && computerChoice === 'Papel')) result = '¡Has ganado! 🏆';
+    else result = '¡Ha ganado la máquina!';
+    document.getElementById('rpsDisplay').textContent = userChoice + ' vs ' + computerChoice;
+    document.getElementById('rpsStatus').textContent = result;
+  });
+});
+
+// 4. Dado
+document.getElementById('diceButton').addEventListener('click', () => {
+  const n = Math.floor(Math.random() * 6) + 1;
+  document.getElementById('diceDisplay').textContent = ['⚀','⚁','⚂','⚃','⚄','⚅'][n-1];
+  document.getElementById('diceStatus').textContent = '¡Ha salido el ' + n + '!';
+});
+
+// 5. Cara o cruz
+document.querySelectorAll('[data-coin]').forEach(button => {
+  button.addEventListener('click', () => {
+    const result = Math.random() < 0.5 ? 'Cara' : 'Cruz';
+    document.getElementById('coinDisplay').textContent = result === 'Cara' ? '🙂 CARA' : '🌙 CRUZ';
+    document.getElementById('coinStatus').textContent =
+      result === button.dataset.coin ? '¡Has acertado! 🏆' : '¡Ha salido ' + result + '! Prueba otra vez.';
+  });
+});
+
+// 6. Reto matemático
+let mathCorrect = 0, mathStreak = 0;
+function newMathQuestion() {
+  const a = Math.floor(Math.random() * 12) + 1;
+  const b = Math.floor(Math.random() * 12) + 1;
+  const op = Math.random() < 0.5 ? '+' : '×';
+  mathCorrect = op === '+' ? a + b : a * b;
+  document.getElementById('mathQuestion').textContent = a + ' ' + op + ' ' + b + ' = ?';
+  document.getElementById('mathAnswer').value = '';
+  document.getElementById('mathStatus').textContent = 'Racha: ' + mathStreak;
+}
+document.getElementById('mathCheck').addEventListener('click', () => {
+  const answer = document.getElementById('mathAnswer').value.trim();
+  if (answer === '') { document.getElementById('mathStatus').textContent = 'Escribe tu respuesta.'; return; }
+  if (Number(answer) === mathCorrect) {
+    mathStreak++;
+    document.getElementById('mathStatus').textContent = '¡Correcto! 🔥 Racha: ' + mathStreak;
+    newMathQuestion();
+  } else {
+    mathStreak = 0;
+    document.getElementById('mathStatus').textContent = 'No es correcto. ¡Inténtalo de nuevo!';
+  }
+});
+document.getElementById('mathNew').addEventListener('click', newMathQuestion);
+document.getElementById('mathAnswer').addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('mathCheck').click(); });
+newMathQuestion();
+
+
+
+// Menú de selección: cada tarjeta abre solo el minijuego elegido.
+(function setupMinigamePicker(){
+  const modalCard = document.querySelector('.minigame-menu-card');
+  const grid = modalCard && modalCard.querySelector('.minigame-grid');
+  if(!grid) return;
+  const cards = Array.from(grid.querySelectorAll('.minigame-card'));
+  cards.forEach((card, index) => {
+    const children = Array.from(card.children);
+    const icon = children.find(el => el.tagName === 'DIV' && !el.classList.contains('minigame-display'));
+    const heading = children.find(el => el.tagName === 'H3');
+    const desc = children.find(el => el.tagName === 'P');
+    const keep = new Set([icon, heading, desc]);
+    const playArea = document.createElement('div');
+    playArea.className = 'game-play-area';
+    children.filter(el => !keep.has(el)).forEach(el => playArea.appendChild(el));
+    card.appendChild(playArea);
+    const launch = document.createElement('button');
+    launch.type = 'button';
+    launch.className = 'pick-launch';
+    launch.textContent = '▶ JUGAR';
+    launch.setAttribute('aria-label', 'Jugar a ' + (heading ? heading.textContent : 'minijuego'));
+    card.appendChild(launch);
+    launch.addEventListener('click', () => {
+      cards.forEach(c => c.classList.remove('selected'));
+      card.classList.add('selected');
+      modalCard.classList.add('playing');
+      const title = modalCard.querySelector('#minigamesTitle');
+      if(title) title.textContent = (heading ? heading.textContent : 'MINIJUEGO').toUpperCase();
+      const back = modalCard.querySelector('#minigameBack');
+      if(back) back.focus();
+    });
+  });
+  const back = modalCard.querySelector('#minigameBack');
+  function returnToMenu(){
+    cards.forEach(c => c.classList.remove('selected'));
+    modalCard.classList.remove('playing');
+    const title = modalCard.querySelector('#minigamesTitle');
+    if(title) title.textContent = 'ARCADE LOS BROS';
+    modalCard.scrollTo({top:0,behavior:'smooth'});
+  }
+  if(back) back.addEventListener('click', returnToMenu);
+})();
+
+// 7-19. Nuevos minijuegos
+const pick = arr => arr[Math.floor(Math.random() * arr.length)];
+const byId = id => document.getElementById(id);
+
+// Mayor o menor
+let higherValue = 7;
+document.querySelectorAll('[data-extra="higher"]').forEach(b => b.addEventListener('click', () => {
+  const next = Math.floor(Math.random()*13)+1, choice = b.dataset.choice;
+  const ok = choice === (next > higherValue ? 'mayor' : 'menor');
+  byId('higherDisplay').textContent = 'Carta: ' + next;
+  byId('higherStatus').textContent = next === higherValue ? '¡Empate! Otra carta.' : (ok ? '¡Correcto! 🏆' : '¡Fallaste!') ;
+  higherValue = next;
+}));
+
+// Dedos rápidos
+let typingTimer = null, typingScore = 0, typingActive = false;
+const typingWords = ['GAMER','ROBLOX','BRO','FORTNITE','ARCADE','JUEGO'];
+function nextTypingWord(){ byId('typingWord').textContent = pick(typingWords); byId('typingInput').value=''; byId('typingInput').focus(); }
+byId('typingStart').addEventListener('click', () => {
+  clearInterval(typingTimer); typingScore=0; typingActive=true; let sec=15;
+  byId('typingStatus').textContent='Puntos: 0 | Tiempo: 15s'; nextTypingWord();
+  typingTimer=setInterval(()=>{sec--;byId('typingStatus').textContent=`Puntos: ${typingScore} | Tiempo: ${sec}s`;if(sec<=0){clearInterval(typingTimer);typingActive=false;byId('typingWord').textContent='¡FIN!';byId('typingStatus').textContent=`¡Has conseguido ${typingScore} puntos!`;}},1000);
+});
+byId('typingInput').addEventListener('input',()=>{if(typingActive&&byId('typingInput').value.trim().toUpperCase()===byId('typingWord').textContent){typingScore++;byId('typingStatus').textContent='Puntos: '+typingScore;nextTypingWord();}});
+
+// Color correcto
+const colorNames=['rojo','azul','verde','amarillo']; let colorScore=0, wantedColor='';
+function newColor(){wantedColor=pick(colorNames);byId('colorDisplay').textContent=wantedColor.toUpperCase();byId('colorDisplay').style.color=wantedColor==='amarillo'?'#ffeb3b':wantedColor; }
+newColor();
+document.querySelectorAll('[data-color]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.color===wantedColor){colorScore++;byId('colorStatus').textContent='¡Correcto! Aciertos: '+colorScore;}else byId('colorStatus').textContent='¡Ese no era! Aciertos: '+colorScore;newColor();}));
+
+// Objetivo 20
+let targetTotal=0;
+byId('targetAdd').addEventListener('click',()=>{if(targetTotal>=20)return;const n=Math.floor(Math.random()*6)+1;targetTotal+=n;byId('targetDisplay').textContent=`Total: ${targetTotal} / 20 (+${n})`;byId('targetStatus').textContent=targetTotal===20?'¡OBJETIVO CONSEGUIDO! 🏆':targetTotal>20?'¡Te has pasado! Reinicia.':'¡Sigue sumando!';});
+byId('targetReset').addEventListener('click',()=>{targetTotal=0;byId('targetDisplay').textContent='Total: 0 / 20';byId('targetStatus').textContent='¡Intenta llegar a 20!';});
+
+// Par o impar
+document.querySelectorAll('[data-extra="even"]').forEach(b=>b.addEventListener('click',()=>{const n=Math.floor(Math.random()*100)+1, parity=n%2?'impar':'par';byId('evenDisplay').textContent=String(n);byId('evenStatus').textContent=b.dataset.choice===parity?'¡Acertaste! 🏆':'¡Era '+parity+'!';}));
+
+// Palabra revuelta
+const words=['PLANETA','GUITARRA','VENTANA','ELEFANTE','PIRATA','VIDEOJUEGO','CASTILLO']; let scrambleAnswer='';
+function newScramble(){scrambleAnswer=pick(words);let s=scrambleAnswer.split('');for(let i=s.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[s[i],s[j]]=[s[j],s[i]];}if(s.join('')===scrambleAnswer)s.reverse();byId('scrambleDisplay').textContent=s.join(' ');byId('scrambleInput').value='';byId('scrambleStatus').textContent='¿Qué palabra es?';}
+byId('scrambleCheck').addEventListener('click',()=>{byId('scrambleStatus').textContent=byId('scrambleInput').value.trim().toUpperCase()===scrambleAnswer?'¡Correcto! 🎉':'No es esa. ¡Prueba otra vez!';});
+byId('scrambleNew').addEventListener('click',newScramble);newScramble();
+
+// Reto de 5 segundos
+let fiveAnswer=0,fiveTimer=null;
+byId('fiveStart').addEventListener('click',()=>{clearTimeout(fiveTimer);const a=Math.floor(Math.random()*10)+1,b=Math.floor(Math.random()*10)+1;fiveAnswer=a+b;byId('fiveDisplay').textContent=`${a} + ${b} = ?`;byId('fiveInput').value='';byId('fiveStatus').textContent='¡5 segundos!';fiveTimer=setTimeout(()=>{fiveTimer=null;byId('fiveStatus').textContent='¡Se acabó el tiempo!';},5000);});
+byId('fiveCheck').addEventListener('click',()=>{if(!fiveTimer)return;clearTimeout(fiveTimer);fiveTimer=null;byId('fiveStatus').textContent=Number(byId('fiveInput').value)===fiveAnswer?'¡Correcto! ⚡':'¡Respuesta incorrecta!';});
+
+// Ordena los números
+let orderExpected=[],orderIndex=0;
+function newOrder(){orderExpected=Array.from({length:5},()=>Math.floor(Math.random()*30)+1).sort((a,b)=>a-b);let nums=[...orderExpected].sort(()=>Math.random()-.5);orderIndex=0;byId('orderButtons').innerHTML='';nums.forEach(n=>{const b=document.createElement('button');b.textContent=n;b.type='button';b.addEventListener('click',()=>{if(b.disabled)return;if(n===orderExpected[orderIndex]){b.disabled=true;orderIndex++;byId('orderStatus').textContent=orderIndex===5?'¡Orden perfecto! 🏆':'¡Bien! Sigue con el siguiente.';}else byId('orderStatus').textContent='Ese no toca todavía. Busca el menor.';});byId('orderButtons').appendChild(b);});byId('orderDisplay').textContent='Encuentra el menor primero';byId('orderStatus').textContent='¡Ordénalos de menor a mayor!';}
+byId('orderNew').addEventListener('click',newOrder);newOrder();
+
+// ¿Qué animal es?
+const animals=[{name:'Perro',sound:'Guau guau',emoji:'🐶'},{name:'Gato',sound:'Miau',emoji:'🐱'},{name:'Vaca',sound:'Muuu',emoji:'🐮'},{name:'Oveja',sound:'Beeee',emoji:'🐑'},{name:'Pato',sound:'Cuac cuac',emoji:'🦆'}];let animalNow=animals[0];
+function newAnimal(){animalNow=pick(animals);byId('animalDisplay').textContent='🔊 '+animalNow.sound;byId('animalChoices').innerHTML='';animals.sort(()=>Math.random()-.5).forEach(a=>{const b=document.createElement('button');b.textContent=a.emoji+' '+a.name;b.type='button';b.addEventListener('click',()=>byId('animalStatus').textContent=a===animalNow?'¡Muy bien! 🏆':'¡Prueba otra vez!');byId('animalChoices').appendChild(b);});}
+byId('animalHear').addEventListener('click',newAnimal);newAnimal();
+
+// Multiplicación exprés
+let multAnswer=0,multScore=0,multEnd=0,multTimer=null;
+function newMult(){const a=Math.floor(Math.random()*12)+1,b=Math.floor(Math.random()*12)+1;multAnswer=a*b;byId('multDisplay').textContent=`${a} × ${b} = ?`;byId('multInput').value='';}
+byId('multStart').addEventListener('click',()=>{clearInterval(multTimer);multScore=0;multEnd=Date.now()+20000;byId('multStatus').textContent='Puntos: 0 | 20 segundos';newMult();multTimer=setInterval(()=>{const s=Math.max(0,Math.ceil((multEnd-Date.now())/1000));byId('multStatus').textContent=`Puntos: ${multScore} | ${s}s`;if(!s){clearInterval(multTimer);byId('multStatus').textContent=`¡Tiempo! Puntuación: ${multScore}`;}},250);});
+byId('multCheck').addEventListener('click',()=>{if(!multEnd||Date.now()>multEnd)return;if(Number(byId('multInput').value)===multAnswer){multScore++;newMult();byId('multStatus').textContent='¡Correcto! Puntos: '+multScore;}else byId('multStatus').textContent='Prueba otra vez.';});
+
+// Puerta misteriosa
+document.querySelectorAll('[data-extra="door"]').forEach(b=>b.addEventListener('click',()=>{const win=Math.floor(Math.random()*3),choice=Number(b.dataset.choice);byId('doorDisplay').textContent=['🚪','🚪','🚪'].map((x,i)=>i===win?(i===choice?'🏆':'👾'):'🚪').join(' ');byId('doorStatus').textContent=choice===win?'¡Has encontrado el premio!':'¡Monstruo! Prueba otra vez.';}));
+
+// Mini trivial
+const trivia=[{q:'¿Cuál es el planeta rojo?',o:['Marte','Venus','Júpiter'],a:'Marte'},{q:'¿Cuántas patas tiene una araña?',o:['6','8','10'],a:'8'},{q:'¿Cuál es el océano más grande?',o:['Atlántico','Índico','Pacífico'],a:'Pacífico'},{q:'¿Qué animal es el más grande?',o:['Elefante','Ballena azul','Jirafa'],a:'Ballena azul'},{q:'¿Cuánto es 5 × 5?',o:['20','25','30'],a:'25'},{q:'¿En qué continente está España?',o:['Europa','Asia','África'],a:'Europa'}];let triviaNow=trivia[0];
+function newTrivia(){triviaNow=pick(trivia);byId('triviaDisplay').textContent=triviaNow.q;byId('triviaChoices').innerHTML='';triviaNow.o.forEach(opt=>{const b=document.createElement('button');b.type='button';b.textContent=opt;b.addEventListener('click',()=>{byId('triviaStatus').textContent=opt===triviaNow.a?'¡Respuesta correcta! 🌍':'¡Incorrecto! Respuesta: '+triviaNow.a;setTimeout(newTrivia,1100);});byId('triviaChoices').appendChild(b);});}
+newTrivia();
+
+// ¡No pulses!
+let dontTimer=null,dontActive=false;
+byId('dontStart').addEventListener('click',()=>{clearInterval(dontTimer);dontActive=true;let s=10;byId('dontPress').disabled=false;byId('dontStatus').textContent='¡No pulses el botón verde!';byId('dontDisplay').textContent='10';dontTimer=setInterval(()=>{s--;byId('dontDisplay').textContent=String(s);if(s<=0){clearInterval(dontTimer);dontActive=false;byId('dontPress').disabled=true;byId('dontStatus').textContent='¡Has resistido! 🏆';}},1000);});
+byId('dontPress').addEventListener('click',()=>{if(!dontActive)return;clearInterval(dontTimer);dontActive=false;byId('dontPress').disabled=true;byId('dontStatus').textContent='¡Has pulsado! Has perdido 😂';byId('dontDisplay').textContent='💥';});
+
+// Supabase Auth: la publishable key es apta para el navegador.
+const SUPABASE_URL = 'https://bhqjastyfzfftojxpdco.supabase.co';
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_ZcHdEYsrI_a7XM6AHMOljg__ZHitQBz';
+const supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
+
+const authModal = document.getElementById('authModal');
+const profileModal = document.getElementById('profileModal');
+const accountButton = document.getElementById('accountButton');
+const accountMenu = document.getElementById('accountMenu');
+const authForm = document.getElementById('authForm');
+const authMessage = document.getElementById('authMessage');
+const authTitle = document.getElementById('authTitle');
+const authIntro = document.getElementById('authIntro');
+const authSubmit = document.getElementById('authSubmit');
+const authPassword = document.getElementById('authPassword');
+const passwordLabel = document.getElementById('passwordLabel');
+const usernameInput = document.getElementById('authUsername');
+const usernameLabel = document.getElementById('usernameLabel');
+let authMode = 'login';
+let currentUser = null;
+
+function openAuth(mode='login') {
+  setAuthMode(mode);
+  authModal.classList.add('open');
+  authModal.setAttribute('aria-hidden','false');
+  accountMenu.hidden = true;
+}
+function closeAuthModal() {
+  authModal.classList.remove('open');
+  authModal.setAttribute('aria-hidden','true');
+}
+function setAuthMode(mode) {
+  authMode = mode;
+  authMessage.textContent = '';
+  authPassword.value = '';
+  usernameInput.value = '';
+  const isSignup = mode === 'signup';
+  const isRecovery = mode === 'recovery';
+  usernameInput.hidden = !isSignup;
+  usernameLabel.hidden = !isSignup;
+  authPassword.hidden = isRecovery;
+  passwordLabel.hidden = isRecovery;
+  authPassword.required = !isRecovery;
+  document.getElementById('showSignup').hidden = isSignup || isRecovery;
+  document.getElementById('showLogin').hidden = mode === 'login';
+  document.getElementById('showRecovery').hidden = isRecovery || isSignup;
+  if (isSignup) {
+    authTitle.textContent = '⭐ Crear cuenta';
+    authIntro.textContent = 'Únete a la comunidad de Los Bros Multijuegos.';
+    authSubmit.textContent = 'Crear cuenta';
+  } else if (isRecovery) {
+    authTitle.textContent = '🔄 Recuperar contraseña';
+    authIntro.textContent = 'Te enviaremos un enlace para restablecer tu contraseña.';
+    authSubmit.textContent = 'Enviar enlace';
+  } else {
+    authTitle.textContent = '🔑 Iniciar sesión';
+    authIntro.textContent = 'Accede a tu cuenta de Los Bros Multijuegos.';
+    authSubmit.textContent = 'Iniciar sesión';
+  }
+}
+accountButton.addEventListener('click', () => {
+  if (currentUser) accountMenu.hidden = !accountMenu.hidden;
+  else openAuth('login');
+});
+document.getElementById('showSignup').addEventListener('click', () => setAuthMode('signup'));
+document.getElementById('showLogin').addEventListener('click', () => setAuthMode('login'));
+document.getElementById('showRecovery').addEventListener('click', () => setAuthMode('recovery'));
+document.getElementById('closeAuth').addEventListener('click', closeAuthModal);
+authModal.addEventListener('click', e => { if (e.target === authModal) closeAuthModal(); });
+
+authForm.addEventListener('submit', async e => {
+  e.preventDefault();
+  authSubmit.disabled = true;
+  authMessage.textContent = 'Un momento...';
+  try {
+    const email = document.getElementById('authEmail').value.trim();
+    const password = authPassword.value;
+    if (authMode === 'signup') {
+      const username = usernameInput.value.trim();
+      if (!username) throw new Error('Escribe un nombre de usuario.');
+      const { data, error } = await supabaseClient.auth.signUp({
+        email, password, options: { data: { username } }
+      });
+      if (error) throw error;
+      if (data.session) {
+        authMessage.textContent = '¡Cuenta creada! Ya has iniciado sesión.';
+        await refreshAccount();
+        setTimeout(closeAuthModal, 900);
+      } else {
+        authMessage.textContent = '¡Registro enviado! Revisa tu email para confirmar la cuenta y después inicia sesión.';
+      }
+    } else if (authMode === 'recovery') {
+      const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
+        redirectTo: window.location.href.split('#')[0]
+      });
+      if (error) throw error;
+      authMessage.textContent = 'Si el email está registrado, recibirás un enlace para cambiar la contraseña.';
+    } else {
+      const { error } = await supabaseClient.auth.signInWithPassword({ email, password });
+      if (error) throw error;
+      authMessage.textContent = '¡Sesión iniciada!';
+      await refreshAccount();
+      setTimeout(closeAuthModal, 700);
+    }
+  } catch (error) {
+    authMessage.textContent = error.message || 'Ha ocurrido un error. Inténtalo de nuevo.';
+  } finally {
+    authSubmit.disabled = false;
+  }
+});
+
+async function refreshAccount() {
+  const { data: { user } } = await supabaseClient.auth.getUser();
+  currentUser = user;
+  if (!user) {
+    accountButton.textContent = '🔑 Iniciar sesión';
+    playerPoints=0;playerEmoji='😀';playerNameColor='#ffffff';updatePointsUI();
+    accountMenu.hidden = true;
+    return;
+  }
+  const { data: profile, error } = await supabaseClient
+    .from('profiles').select('username, role').eq('id', user.id).maybeSingle();
+  if (error) console.error('No se pudo cargar el perfil:', error.message);
+  const username = profile?.username || user.user_metadata?.username || user.email;
+  accountButton.textContent = playerEmoji + ' ' + username;
+  accountButton.style.color = playerNameColor;
+  document.getElementById('accountGreeting').textContent = '¡Hola, ' + username + '!';
+  document.getElementById('profileUsername').textContent = username;
+  document.getElementById('profileEmail').textContent = user.email || '';
+  const isAdmin = profile?.role === 'admin';
+  document.getElementById('profileRole').textContent = isAdmin ? '👑 Administrador' : '⭐ Usuario';
+  document.getElementById('profileRole').className = isAdmin ? 'role-admin' : '';
+  document.getElementById('adminPanel').hidden = !isAdmin;
+  document.getElementById('newUsername').value = username;
+  if(typeof loadPlayerStyle==='function') await loadPlayerStyle();
+}
+document.getElementById('profileButton').addEventListener('click', async () => {
+  accountMenu.hidden = true;
+  await refreshAccount();
+  profileModal.classList.add('open');
+  profileModal.setAttribute('aria-hidden','false');
+});
+document.getElementById('closeProfile').addEventListener('click', () => {
+  profileModal.classList.remove('open');
+  profileModal.setAttribute('aria-hidden','true');
+});
+profileModal.addEventListener('click', e => {
+  if (e.target === profileModal) {
+    profileModal.classList.remove('open');
+    profileModal.setAttribute('aria-hidden','true');
+  }
+});
+document.getElementById('saveProfile').addEventListener('click', async () => {
+  const message = document.getElementById('profileMessage');
+  const username = document.getElementById('newUsername').value.trim();
+  if (!username) { message.textContent = 'Escribe un nombre válido.'; return; }
+  if (username.length > 24) { message.textContent = 'Máximo 24 caracteres.'; return; }
+  const { error } = await supabaseClient.from('profiles')
+    .update({ username }).eq('id', currentUser.id);
+  if (error) {
+    message.textContent = error.code === '23505' ? 'Ese nombre ya está en uso.' : error.message;
+    return;
+  }
+  await supabaseClient.auth.updateUser({ data: { username } });
+  message.textContent = '¡Perfil actualizado!';
+  await refreshAccount();
+});
+document.getElementById('logoutButton').addEventListener('click', async () => {
+  const { error } = await supabaseClient.auth.signOut();
+  if (error) alert(error.message);
+  await refreshAccount();
+});
+supabaseClient.auth.onAuthStateChange((_event, session) => {
+  currentUser = session?.user || null;
+  refreshAccount();
+});
+refreshAccount();
+
+
+// ===== PUNTOS, PERFIL Y TIENDA =====
+const pointEmojiList = ['😀','😎','🤩','🥳','🤖','👻','🐱','🐸','🦊','🐼','🐵','🦁','🐯','🐲','🦄','🐧','🐨','🐙','👑','💎','🔥','⚡','🎮','🏆','🚀','🍀','🍕','🍉','⭐','❤️'];
+const nameColors = ['#ffffff','#ff4d4d','#ff8a00','#ffd43b','#69db7c','#20c997','#22b8cf','#339af0','#5c7cfa','#845ef7','#be4bdb','#f06595','#ff6bcb','#a9e34b','#e6fcf5','#ffd8a8'];
+let playerPoints=0, playerEmoji='😀', playerNameColor='#ffffff', rewardNoticeShown=false;
+const shopModal=byId('shopModal'), rewardLoginModal=byId('rewardLoginModal');
+function showModal(el){el.classList.add('open');el.setAttribute('aria-hidden','false');}
+function hideModal(el){el.classList.remove('open');el.setAttribute('aria-hidden','true');}
+function updatePointsUI(){
+ const a=byId('profilePoints'), b=byId('shopPoints');
+ if(a)a.textContent=String(playerPoints); if(b)b.textContent=String(playerPoints);
+ const av=byId('profileAvatar');if(av)av.textContent=playerEmoji;
+ const name=byId('profileUsername');if(name)name.style.color=playerNameColor;
+}
+async function loadPlayerStyle(){
+ if(!currentUser)return;
+ const {data,error}=await supabaseClient.from('profiles').select('points, avatar_emoji, username_color').eq('id',currentUser.id).maybeSingle();
+ if(error){console.error('No se pudieron cargar los puntos del perfil:',error.message);const pm=byId('profilePoints');if(pm)pm.textContent='Error';return;}
+ playerPoints=Number(data?.points)||0;playerEmoji=data?.avatar_emoji||'😀';playerNameColor=data?.username_color||'#ffffff';updatePointsUI();
+}
+async function savePlayerStyle(fields){
+ if(!currentUser)return;
+ const {error}=await supabaseClient.from('profiles').update(fields).eq('id',currentUser.id);
+ if(error){byId('shopMessage').textContent='No se pudo guardar. Comprueba que has ejecutado el SQL de configuración.';return false;}
+ return true;
+}
+let pointSaveQueue = Promise.resolve();
+function showPointToast(message, isError=false){
+ let toast=document.getElementById('pointsToast');
+ if(!toast){toast=document.createElement('div');toast.id='pointsToast';toast.className='points-toast';toast.setAttribute('role','status');toast.setAttribute('aria-live','polite');document.body.appendChild(toast);}
+ toast.textContent=message;
+ toast.classList.toggle('error',isError);
+ toast.classList.add('visible');
+ clearTimeout(toast._hideTimer);
+ toast._hideTimer=setTimeout(()=>toast.classList.remove('visible'),2600);
+}
+function awardGamePoint(){
+ const user=currentUser;
+ if(!user){
+  if(!rewardNoticeShown){rewardNoticeShown=true;showModal(rewardLoginModal);}
+  return Promise.resolve(false);
+ }
+ // Serializar los guardados y leer el valor real de la base de datos evita perder puntos
+ // cuando el jugador acierta varias veces seguidas.
+ pointSaveQueue=pointSaveQueue.then(async()=>{
+  const {data:profile,error:readError}=await supabaseClient.from('profiles')
+   .select('points').eq('id',user.id).maybeSingle();
+  if(readError) throw readError;
+  if(!profile) throw new Error('No existe tu perfil en la tabla profiles. Comprueba el registro de usuarios.');
+  const nextPoints=(Number(profile.points)||0)+1;
+  const {data:updated,error:updateError}=await supabaseClient.from('profiles')
+   .update({points:nextPoints}).eq('id',user.id).select('points').maybeSingle();
+  if(updateError) throw updateError;
+  if(!updated) throw new Error('Supabase no permitió guardar los puntos. Revisa los permisos RLS de profiles.');
+  if(currentUser && currentUser.id===user.id){
+   playerPoints=Number(updated.points)||nextPoints;
+   updatePointsUI();
+  }
+  showPointToast('⭐ ¡+1 punto guardado! Total: '+nextPoints);
+  return true;
+ }).catch(error=>{
+  console.error('Error guardando puntos:',error);
+  showPointToast('No se pudo guardar el punto: '+(error.message||'revisa Supabase'),true);
+  const msg=byId('shopMessage');if(msg)msg.textContent='Error guardando puntos: '+(error.message||'revisa Supabase');
+  return false;
+ });
+ return pointSaveQueue;
+}
+byId('rewardLoginButton').addEventListener('click',()=>{hideModal(rewardLoginModal);rewardNoticeShown=false;openAuth('login');});
+byId('shopButton').addEventListener('click',async()=>{accountMenu.hidden=true;if(!currentUser){openAuth('login');return;}await loadPlayerStyle();byId('shopMessage').textContent='';showModal(shopModal);});
+byId('closeShop').addEventListener('click',()=>hideModal(shopModal));
+shopModal.addEventListener('click',e=>{if(e.target===shopModal)hideModal(shopModal);});
+byId('nameColorButton').addEventListener('click',async()=>{accountMenu.hidden=true;if(!currentUser){openAuth('login');return;}await loadPlayerStyle();showModal(shopModal);byId('shopMessage').textContent='Elige un color en la tienda.';});
+pointEmojiList.forEach(emoji=>{const b=document.createElement('button');b.type='button';b.className='emoji-choice';b.textContent=emoji;b.title='Usar '+emoji;b.addEventListener('click',async()=>{if(playerPoints<10){byId('shopMessage').textContent='Necesitas 10 puntos para reclamar este emoji.';return;}if(!await savePlayerStyle({points:playerPoints-10,avatar_emoji:emoji}))return;playerPoints-=10;playerEmoji=emoji;updatePointsUI();byId('shopMessage').textContent='¡Icono de perfil actualizado!';});byId('emojiGrid').appendChild(b);});
+nameColors.forEach(color=>{const b=document.createElement('button');b.type='button';b.className='color-choice';b.style.background=color;b.title=color;b.setAttribute('aria-label','Elegir color '+color);b.addEventListener('click',async()=>{if(playerPoints<10){byId('shopMessage').textContent='Necesitas 10 puntos para cambiar el color.';return;}if(!await savePlayerStyle({points:playerPoints-10,username_color:color}))return;playerPoints-=10;playerNameColor=color;updatePointsUI();byId('shopMessage').textContent='¡Color del nombre actualizado!';});byId('colorGrid').appendChild(b);});
+// Detecta resultados reales de acierto/victoria en TODOS los minijuegos.
+function isWinningMinigameMessage(message){
+ const t=(message||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/¡|!/g,'').trim();
+ if(/\\b(correcto|acertaste|adivinaste|has adivinado|lo has adivinado|has acertado|respuesta correcta|orden perfecto|objetivo conseguido|has resistido|has encontrado el premio|has ganado|ganaste)\\b/.test(t)) return true;
+ // En los juegos de tiempo solo cuenta si la puntuación final es mayor que cero.
+ const achieved=t.match(/has conseguido\\s+(\\d+)\\s+puntos/);
+ if(achieved && Number(achieved[1])>0) return true;
+ const timed=t.match(/(?:tiempo|se acabo el tiempo).*?puntuacion:?\\s*(\\d+)/);
+ if(timed && Number(timed[1])>0) return true;
+ return false;
+}
+const statusObserver=new MutationObserver(records=>{
+ const changedStatuses=new Set();
+ for(const record of records){
+  const el=record.target.nodeType===3?record.target.parentElement:record.target;
+  const status=el?.closest?.('[id$="Status"]') || (el?.id?.endsWith('Status')?el:null);
+  if(status) changedStatuses.add(status);
+ }
+ // One point for each result update. Multiple DOM mutation records from the same
+ // text update are collapsed into one award, but later wins are counted separately.
+ for(const status of changedStatuses){
+  if(isWinningMinigameMessage(status.textContent)) awardGamePoint();
+ }
+});
+document.querySelectorAll('[id$="Status"]').forEach(el=>
+ statusObserver.observe(el,{childList:true,subtree:true,characterData:true})
+);
+const robloxModal=document.getElementById('robloxModal');
+const robloxTrigger=document.getElementById('robloxTrigger');
+const closeRoblox=document.getElementById('closeRoblox');
+function openRoblox(){robloxModal.classList.add('open');robloxModal.setAttribute('aria-hidden','false');closeRoblox.focus()}
+function hideRoblox(){robloxModal.classList.remove('open');robloxModal.setAttribute('aria-hidden','true');robloxTrigger.focus()}
+robloxTrigger.addEventListener('click',openRoblox);
+closeRoblox.addEventListener('click',hideRoblox);
+robloxModal.addEventListener('click',e=>{if(e.target===robloxModal)hideRoblox()});
+
+const modal=document.getElementById('contactModal'),link=document.getElementById('contactLink'),close=document.getElementById('closeContact');
+function openModal(e){e.preventDefault();modal.classList.add('open');modal.setAttribute('aria-hidden','false');close.focus()}
+function closeModal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');link.focus()}
+link.addEventListener('click',openModal);close.addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+
+const latestVideoModal=document.getElementById('latestVideoModal');
+const latestVideoOpen=document.getElementById('latestVideoOpen');
+const latestVideoClose=document.getElementById('latestVideoClose');
+const latestVideoFrame=document.getElementById('latestVideoFrame');
+const latestVideoLink=document.getElementById('latestVideoLink');
+const latestVideoFallback='3jdSFVTuX1o';
+let latestVideoId=latestVideoFallback;
+async function refreshLatestVideo(){
+  try{
+    const response=await fetch('./latest-video.json? t='.replace(' ','')+Date.now(),{cache:'no-store'});
+    if(!response.ok) return;
+    const data=await response.json();
+    if(data && /^[a-zA-Z0-9_-]{11}$/.test(data.videoId) && data.videoId!==latestVideoId){
+      latestVideoId=data.videoId;
+      if(latestVideoFrame) latestVideoFrame.src='https://www.youtube.com/embed/'+latestVideoId;
+      if(latestVideoLink) latestVideoLink.href='https://www.youtube.com/watch?v='+latestVideoId;
+      const note=document.querySelector('.latest-video-note');
+      if(note) note.textContent=data.title ? 'Último vídeo: '+data.title : 'Último vídeo publicado en el canal.';
+    }
+  }catch(error){console.warn('No se pudo actualizar el último vídeo:',error);}
+}
+function openLatestVideo(){
+  latestVideoModal.classList.add('open');
+  latestVideoModal.setAttribute('aria-hidden','false');
+  if(latestVideoFrame && !latestVideoFrame.src) latestVideoFrame.src='https://www.youtube.com/embed/'+latestVideoId;
+  refreshLatestVideo();
+  latestVideoClose.focus();
+}
+function closeLatestVideo(){
+  latestVideoModal.classList.remove('open');
+  if(latestVideoFrame) latestVideoFrame.src='';
+  latestVideoModal.setAttribute('aria-hidden','true');
+  latestVideoOpen.focus();
+}
+latestVideoOpen.addEventListener('click',openLatestVideo);
+latestVideoClose.addEventListener('click',closeLatestVideo);
+latestVideoModal.addEventListener('click',e=>{if(e.target===latestVideoModal)closeLatestVideo()});
+
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&latestVideoModal.classList.contains('open'))closeLatestVideo();if(e.key==='Escape'&&modal.classList.contains('open'))closeModal();if(e.key==='Escape'&&robloxModal.classList.contains('open'))hideRoblox();if(e.key==='Escape'&&minigamesModal.classList.contains('open'))hideMinigames();if(e.key==='Escape'&&authModal.classList.contains('open'))closeAuthModal();if(e.key==='Escape'&&profileModal.classList.contains('open')){profileModal.classList.remove('open');profileModal.setAttribute('aria-hidden','true')}});
+</script>
+</body></html>
